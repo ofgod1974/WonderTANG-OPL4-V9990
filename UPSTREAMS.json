@@ -10,12 +10,27 @@
     "source_prefix": "moon/"
   },
   "integration": "Experimental OPL4 + Tiny9990 for WonderTANG 2.0b / 2.02b; no Nextor",
-  "firmware_sha256": "256c658fbe7e0be09aeeb57c3cd7ef7174c82f88c55fc688895a505c40b55734",
+  "firmware_sha256": null,
   "gowin_version": "1.9.12",
   "place_option": 2,
   "route_option": 0,
-  "validation": "Zero analyzed setup/hold violations, minimum setup slack 0.009 ns. Tester reports good V9990 graphics and OPL4 audio in Monkey Island 1 and 2 conversions; no full RTL simulation or exhaustive hardware validation.",
-  "version": "0.2.0",
-  "local_alias": "Versione 1 / flag-only",
-  "firmware_file": "firmware/wonder_opl4_v9990_v0.2.0.fs"
+  "validation": "HDMI wrapper/packet/FIFO RTL regression passed. FPGA timing validation in progress. No HDMI hardware test.",
+  "version": "0.3.0-hdmi-preview1",
+  "local_alias": "OPL4 stereo HDMI preview; original UMA and Versione 1 P6 fix",
+  "firmware_file": "firmware/wonder_opl4_v9990_hdmi_preview.fs",
+  "baseline": {
+    "version": "0.2.0",
+    "firmware_file": "firmware/wonder_opl4_v9990_v0.2.0.fs",
+    "firmware_sha256": "256c658fbe7e0be09aeeb57c3cd7ef7174c82f88c55fc688895a505c40b55734",
+    "validation": "Zero analyzed setup/hold violations, minimum setup slack 0.009 ns. Tester reports good V9990 graphics and OPL4 audio in Monkey Island 1 and 2 conversions; no full RTL simulation or exhaustive hardware validation."
+  },
+  "HDMI": {
+    "origin": "https://github.com/hdl-util/hdmi",
+    "author": "Sameer Puri",
+    "via": "Papipapito/MoonTANG",
+    "via_commit": "b2770265d02cdf30c721a8ace12793e63ec6e776",
+    "license_choice": "MIT",
+    "details": "docs/hdmi-preview.md"
+  },
+  "firmware_status": "No HDMI bitstream distributed while timing validation is pending."
 }

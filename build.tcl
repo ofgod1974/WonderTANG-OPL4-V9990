@@ -4,7 +4,7 @@ add_file rtl/src/board/rev1/board_rev1_bus.sv
 add_file rtl/src/board/rev1/board_rev1_tmds.sv
 add_file rtl/src/board/wt200b/board_wt200b_clock.sv
 add_file rtl/src/board/wt200b/board_wt200b_config.sv
-add_file rtl/src/board/rev1/dvi_tx/dvi_tx.v
+add_file rtl/src/hdmi_audio_cdc.sv
 add_file rtl/src/cartridge_v9990.sv
 add_file rtl/src/config.sv
 add_file rtl/src/peripheral/msx/bus.sv
@@ -78,9 +78,17 @@ add_file rtl/src/board/wt200b/board_wt200b.cst
 add_file combined.sdc
 set_option -use_mspi_as_gpio 1 -use_sspi_as_gpio 1
 set_option -top_module WONDER_OPL4_V9990_TOP -verilog_std sysv2017 -include_path {moon/src rtl/src}
-set_option -output_base_name wonder_opl4_v9990_flagfix
+set_option -output_base_name wonder_opl4_v9990_hdmi_preview
 set_option -place_option 2
 set_option -route_option 0
+add_file moon/hdmi/tmds_channel.sv
+add_file moon/hdmi/audio_packet_fifo.sv
+add_file moon/hdmi/packet_picker.sv
+add_file moon/hdmi/packet_assembler.sv
+add_file moon/hdmi/audio_sample_packet.sv
+add_file moon/hdmi/audio_info_frame.sv
+add_file moon/hdmi/auxiliary_video_information_info_frame.sv
+add_file moon/hdmi/source_product_description_info_frame.sv
 run syn
 run pnr
 

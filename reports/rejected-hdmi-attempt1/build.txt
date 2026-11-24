@@ -1,0 +1,558 @@
+*** GOWIN Tcl Command Line Console  *** 
+current device: GW2AR-18C  GW2AR-LV18QN88C8/I7
+add new file: "rtl/src/board/board_id.sv"
+add new file: "rtl/src/board/rev1/board_rev1_bus.sv"
+add new file: "rtl/src/board/rev1/board_rev1_tmds.sv"
+add new file: "rtl/src/board/wt200b/board_wt200b_clock.sv"
+add new file: "rtl/src/board/wt200b/board_wt200b_config.sv"
+add new file: "rtl/src/hdmi_audio_cdc.sv"
+add new file: "rtl/src/cartridge_v9990.sv"
+add new file: "rtl/src/config.sv"
+add new file: "rtl/src/peripheral/msx/bus.sv"
+add new file: "rtl/src/peripheral/ram/ram.sv"
+add new file: "rtl/src/peripheral/ram/sdram.sv"
+add new file: "rtl/src/peripheral/ram/uma.sv"
+add new file: "rtl/src/peripheral/sound/i2s_audio_tx.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_bitmap.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_blit.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_blit_addr.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_blit_bitmask.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_blit_fifo.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_clock.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_color_decode.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_palette.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_pattern.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_port.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_priority.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_ram.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_selector.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_shift_buffer.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_sprite.sv"
+add new file: "rtl/src/peripheral/video/tiny9990/t9990_timing.sv"
+add new file: "rtl/src/peripheral/video/video.sv"
+add new file: "rtl/src/peripheral/video/video_dummy.sv"
+add new file: "rtl/src/peripheral/video/video_upscan.sv"
+add new file: "moon/opl3/opl3_pkg.sv"
+add new file: "moon/opl3/afifo.v"
+add new file: "moon/opl3/calc_envelope_shift.sv"
+add new file: "moon/opl3/calc_phase_inc.sv"
+add new file: "moon/opl3/calc_rhythm_phase.sv"
+add new file: "moon/opl3/channels.sv"
+add new file: "moon/opl3/clk_div.sv"
+add new file: "moon/opl3/control_operators.sv"
+add new file: "moon/opl3/dac_prep.sv"
+add new file: "moon/opl3/edge_detector.sv"
+add new file: "moon/opl3/envelope_generator.sv"
+add new file: "moon/opl3/host_if.sv"
+add new file: "moon/opl3/ksl_add_rom.sv"
+add new file: "moon/opl3/leds.sv"
+add new file: "moon/opl3/mem_multi_bank.sv"
+add new file: "moon/opl3/mem_multi_bank_reset.sv"
+add new file: "moon/opl3/mem_simple_dual_port.sv"
+add new file: "moon/opl3/mem_simple_dual_port_async_read.sv"
+add new file: "moon/opl3/mem_simple_dual_port_bram.sv"
+add new file: "moon/opl3/operator.sv"
+add new file: "moon/opl3/opl3.sv"
+add new file: "moon/opl3/opl3_exp_lut.sv"
+add new file: "moon/opl3/opl3_log_sine_lut.sv"
+add new file: "moon/opl3/phase_generator.sv"
+add new file: "moon/opl3/pipeline_sr.sv"
+add new file: "moon/opl3/reset_sync.sv"
+add new file: "moon/opl3/synchronizer.sv"
+add new file: "moon/opl3/timer.sv"
+add new file: "moon/opl3/timers.sv"
+add new file: "moon/opl3/tremolo.sv"
+add new file: "moon/opl3/trick_sw_detection.sv"
+add new file: "moon/opl3/vibrato.sv"
+add new file: "moon/src/opl4fm.v"
+add new file: "moon/opl4wave/ymf278b_gowin.v"
+add new file: "moon/src/opl4_pcm.v"
+add new file: "moon/src/wave_sdram.v"
+add new file: "moon/src/yrw801_loader.v"
+add new file: "moon/src/flash_rw.v"
+add new file: "moon/src/i2s_feed.v"
+add new file: "moon/src/moontang_shared_core.sv"
+add new file: "rtl/src/wave_uma_bridge.sv"
+add new file: "rtl/src/combined_top.sv"
+add new file: "rtl/src/board/wt200b/board_wt200b.cst"
+add new file: "combined.sdc"
+add new file: "moon/hdmi/tmds_channel.sv"
+add new file: "moon/hdmi/packet_picker.sv"
+add new file: "moon/hdmi/packet_assembler.sv"
+add new file: "moon/hdmi/audio_sample_packet.sv"
+add new file: "moon/hdmi/audio_info_frame.sv"
+add new file: "moon/hdmi/auxiliary_video_information_info_frame.sv"
+add new file: "moon/hdmi/source_product_description_info_frame.sv"
+WARN  (SP0012) : Include path "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src rtl\src" does not exist
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\board_id.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\wt200b\board_wt200b_config.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\config.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\rev1\board_rev1_bus.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\rev1\board_rev1_tmds.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\wt200b\board_wt200b_clock.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\hdmi_audio_cdc.sv'
+WARN  (EX2478) : Non-net output port 'sample_enable' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\hdmi_audio_cdc.sv":10)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\video.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_port.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\cartridge_v9990.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\msx\bus.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\ram\ram.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\ram\sdram.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\ram\uma.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\sound\i2s_audio_tx.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_bitmap.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_addr.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_bitmask.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_fifo.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_clock.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_color_decode.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_palette.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_pattern.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_priority.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_timing.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_ram.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_selector.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_shift_buffer.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_sprite.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\video_dummy.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\video_upscan.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\opl3_pkg.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\afifo.v'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_envelope_shift.sv'
+WARN  (EX2478) : Non-net output port 'rate_hi_p2' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_envelope_shift.sv":60)
+WARN  (EX2478) : Non-net output port 'env_shift_p2' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_envelope_shift.sv":61)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_phase_inc.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_rhythm_phase.sv'
+WARN  (EX2478) : Non-net output port 'rhythm_phase_p3' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_rhythm_phase.sv":58)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\clk_div.sv'
+WARN  (EX2478) : Non-net output port 'clk_en' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\clk_div.sv":50)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv'
+WARN  (EX2478) : Non-net output port 'ops_done_pulse' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":57)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\dac_prep.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\edge_detector.sv'
+WARN  (EX2478) : Non-net output port 'edge_detected' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\edge_detector.sv":58)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv'
+WARN  (EX2478) : Non-net output port 'env_p3' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":72)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\host_if.sv'
+WARN  (EX2478) : Non-net output port 'opl3_reg_wr' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\host_if.sv":57)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\ksl_add_rom.sv'
+WARN  (EX2478) : Non-net output port 'ksl_add_p2' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\ksl_add_rom.sv":52)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\leds.sv'
+WARN  (EX2478) : Non-net output port 'led' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\leds.sv":49)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank_reset.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_bram.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\operator.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\opl3.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\opl3_exp_lut.sv'
+WARN  (EX2478) : Non-net output port 'out' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\opl3_exp_lut.sv":52)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\opl3_log_sine_lut.sv'
+WARN  (EX2478) : Non-net output port 'out' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\opl3_log_sine_lut.sv":52)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv'
+WARN  (EX2478) : Non-net output port 'out_p6' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":61)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv'
+WARN  (EX2478) : Non-net output port 'out' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":52)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\reset_sync.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\synchronizer.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timer.sv'
+WARN  (EX2478) : Non-net output port 'timer_overflow_pulse' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timer.sv":52)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timers.sv'
+WARN  (EX2478) : Non-net output port 'irq_n' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timers.sv":50)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\tremolo.sv'
+WARN  (EX2478) : Non-net output port 'am_val_p2' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\tremolo.sv":52)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\trick_sw_detection.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\vibrato.sv'
+WARN  (EX2478) : Non-net output port 'vib_val_p2' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\vibrato.sv":52)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4fm.v'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v'
+WARN  (EX2987) : Variable 'si' must explicitly be declared as automatic or static("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1130)
+WARN  (EX2987) : Variable 'qi' must explicitly be declared as automatic or static("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1137)
+WARN  (EX2987) : Variable 'ri' must explicitly be declared as automatic or static("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1260)
+WARN  (EX2987) : Variable 'ri' must explicitly be declared as automatic or static("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1266)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4_pcm.v'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\wave_sdram.v'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\yrw801_loader.v'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\flash_rw.v'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\i2s_feed.v'
+WARN  (EX2478) : Non-net output port 'sample' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\i2s_feed.v":26)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\moontang_shared_core.sv'
+WARN  (EX2478) : Non-net output port 'mix_l' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\moontang_shared_core.sv":76)
+WARN  (EX2478) : Non-net output port 'mix_r' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\moontang_shared_core.sv":77)
+WARN  (EX2478) : Non-net output port 'mix_mono' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\moontang_shared_core.sv":78)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\wave_uma_bridge.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\combined_top.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\tmds_channel.sv'
+WARN  (EX2478) : Non-net output port 'tmds' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\tmds_channel.sv":16)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_picker.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_assembler.sv'
+WARN  (EX2478) : Non-net output port 'counter' cannot be initialized at declaration in SystemVerilog mode("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_assembler.sv":11)
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\audio_sample_packet.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\audio_info_frame.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\auxiliary_video_information_info_frame.sv'
+Analyzing Verilog file 'C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\source_product_description_info_frame.sv'
+Compiling module 'WONDER_OPL4_V9990_TOP'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\combined_top.sv":39)
+Compiling module 'BOARD_WT200B_CLOCK'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\wt200b\board_wt200b_clock.sv":42)
+Compiling module 'BOARD_REV1_BUS(Bus=BUS_IF_MSX)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\rev1\board_rev1_bus.sv":39)
+Compiling module 'PIN_FILTER'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\rev1\board_rev1_bus.sv":287)
+Compiling module 'SDRAM(Ram=RAM_IF_DEVICE)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\ram\sdram.sv":39)
+Compiling module 'UMA(SYNC_CLK_EN=0,Primary=RAM_IF_HOST,Secondary=RAM_IF_DEVICE,Uma=UMA_IF_DEVICE)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\ram\uma.sv":59)
+Compiling module 'CARTRIDGE_V9990(Bus=BUS_IF_CARTRIDGE,Ram=RAM_IF_HOST,UmaClock=UMA_IF_CLK,Video=VIDEO_IF_OUT)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\cartridge_v9990.sv":39)
+Compiling module 'T9990'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990.sv":49)
+Compiling module 'T9990_CLOCK(REG=T9990_REGISTER_IF_VDP)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_clock.sv":39)
+Compiling module 'T9990_PORT(CPU_MEM=T9990_CPU_MEM_IF_CPU,P2_CPU_TO_VDP=T9990_P2_CPU_TO_VDP_IF_CPU,P2_VDP_TO_CPU=T9990_P2_VDP_TO_CPU_IF_CPU,STATUS=T9990_STATUS_IF_CPU,REG=T9990_REGISTER_IF_CPU,PAL=T9990_PALETTE_IF_CPU)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_port.sv":345)
+Compiling module 'T9990_TIMING(REG=T9990_REGISTER_IF_VDP,STATUS=T9990_STATUS_IF_TIM,MEM=T9990_MEM_TIMING_TG)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_timing.sv":72)
+Compiling module 'T9990_TIMING_TABLE(REG=T9990_REGISTER_IF_VDP)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_timing.sv":674)
+Compiling module 'T9990_RAM(TIMING=T9990_MEM_TIMING_RAM,VC_MEM=T9990_VC_MEM_IF_RAM,SP_MEM=T9990_VDP_MEM_IF_RAM,BP_MEM=T9990_VDP_MEM_IF_RAM,PA_MEM=T9990_VDP_MEM_IF_RAM,PB_MEM=T9990_VDP_MEM_IF_RAM)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_ram.sv":256)
+Compiling module 'T9990_URB_RAM_VC(VC_MEM=T9990_VC_MEM_IF_VDP,CPU_MEM=T9990_CPU_MEM_IF_RAM,CMD_MEM=T9990_CMD_MEM_IF_RAM)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_ram.sv":127)
+Compiling module 'T9990_BLIT(CMD_MEM=T9990_CMD_MEM_IF_VDP,P2_CPU_TO_VDP=T9990_P2_CPU_TO_VDP_IF_VDP,P2_VDP_TO_CPU=T9990_P2_VDP_TO_CPU_IF_VDP,REG=T9990_REGISTER_IF_VDP,STATUS=T9990_STATUS_IF_CMD)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit.sv":46)
+Compiling module 'T9990_BLIT_FIFO'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_fifo.sv":36)
+WARN  (EX3791) : Expression size 128 truncated to fit in target size 64("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_fifo.sv":250)
+WARN  (EX3791) : Expression size 64 truncated to fit in target size 32("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_fifo.sv":251)
+WARN  (EX3791) : Expression size 128 truncated to fit in target size 32("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_fifo.sv":288)
+Compiling module 'T9990_BLIT_ADDR'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_addr.sv":39)
+Compiling module 'T9990_BLIT_CALC_COUNT'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit.sv":1372)
+Compiling module 'T9990_BLIT_BITMASK'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_bitmask.sv":39)
+Compiling module 'T9990_BLIT_BITMASK_2BPP'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_bitmask.sv":108)
+Compiling module 'T9990_BLIT_BITMASK_4BPP'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_bitmask.sv":667)
+Compiling module 'T9990_BLIT_BITMASK_8BPP'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_bitmask.sv":826)
+Compiling module 'T9990_BLIT_BITMASK_16BPP'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_blit_bitmask.sv":881)
+Compiling module 'T9990_SPRITE(REG=T9990_REGISTER_IF_VDP,MEM=T9990_VDP_MEM_IF_VDP)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_sprite.sv":42)
+Compiling module 'T9990_SPRITE_PATTERN'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_sprite.sv":865)
+Compiling module 'T9990_PATTERN(REG=T9990_REGISTER_IF_VDP,MEM=T9990_VDP_MEM_IF_VDP)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_pattern.sv":40)
+Compiling module 'TINY9990_PATTERN_GEN(PAT_ADDR=19'b0000000000000000000,NAME_ADDR=19'b1111100000000000000,REG=T9990_REGISTER_IF_VDP,MEM=T9990_VDP_MEM_IF_VDP)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_pattern.sv":124)
+Compiling module 'T9990_SHIFT_BUFFER(BIT_WIDTH=8)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_shift_buffer.sv":36)
+Extracting RAM for identifier 'buffer'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_shift_buffer.sv":48)
+Compiling module 'T9990_PATTERN(IS_B=1,PAT_ADDR=19'h40000,NAME_ADDR=19'h7E000,REG=T9990_REGISTER_IF_VDP,MEM=T9990_VDP_MEM_IF_VDP)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_pattern.sv":40)
+Compiling module 'TINY9990_PATTERN_GEN(IS_B=1,PAT_ADDR=19'b1000000000000000000,NAME_ADDR=19'b1111110000000000000,REG=T9990_REGISTER_IF_VDP,MEM=T9990_VDP_MEM_IF_VDP)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_pattern.sv":124)
+Compiling module 'T9990_BITMAP(REG=T9990_REGISTER_IF_VDP,MEM=T9990_VDP_MEM_IF_VDP)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_bitmap.sv":39)
+Compiling module 'TINY9990_BITMAP_GEN(REG=T9990_REGISTER_IF_VDP,MEM=T9990_VDP_MEM_IF_VDP)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_bitmap.sv":117)
+Compiling module 'T9990_BITMAP_BUFFER'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_bitmap.sv":423)
+Compiling module 'T9990_BITMAP_MEM'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_bitmap.sv":402)
+Extracting RAM for identifier 'buffer'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_bitmap.sv":412)
+Compiling module 'T9990_SHIFT_BUFFER(BIT_WIDTH=23)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_shift_buffer.sv":36)
+Extracting RAM for identifier 'buffer'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_shift_buffer.sv":48)
+Compiling module 'T9990_PRIORITY'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_priority.sv":39)
+Compiling module 'T9990_PALETTE(PAL=T9990_PALETTE_IF_PAL)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_palette.sv":39)
+Extracting RAM for identifier 'buffer'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_palette.sv":76)
+Compiling module 'T9990_PALETTE_REG'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_palette.sv":107)
+Compiling module 'T9990_COLOR_DECODE(REG=T9990_REGISTER_IF_VDP)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_color_decode.sv":41)
+Compiling module 'T9990_COLOR_DECODE_DELAY'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_color_decode.sv":255)
+Compiling module 'T9990_COLOR_DECODE_Y_BUFF'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_color_decode.sv":299)
+Compiling module 'T9990_SELECTOR'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\tiny9990\t9990_selector.sv":39)
+Compiling module 'VIDEO_UPSCAN(IN=VIDEO_IF_IN,OUT=VIDEO_IF_OUT)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\video_upscan.sv":42)
+Compiling module 'VIDEO_UPSCAN_STRETCH_BUFFER(ROW_COUNT=3)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\video_upscan.sv":321)
+Compiling module 'VIDEO_UPSCAN_BUFFER(COUNT=16'b0000100100000000)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\video\video_upscan.sv":880)
+Compiling module 'BOARD_REV1_HDMI_AUDIO_OUT(IN=VIDEO_IF_IN)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\rev1\board_rev1_tmds.sv":39)
+Compiling module 'BOARD_REV1_TMDS_OUT_DELAY'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\rev1\board_rev1_tmds.sv":228)
+Compiling module 'HDMI_AUDIO_CDC'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\hdmi_audio_cdc.sv":6)
+Compiling module 'packet_picker(VIDEO_ID_CODE=0,VIDEO_RATE=27000000.0,AUDIO_BIT_WIDTH=16,AUDIO_RATE=48000,VENDOR_NAME="ofgod",PRODUCT_DESCRIPTION="WonderTANG OPL4")'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_picker.sv":5)
+Extracting RAM for identifier 'audio_sample_word_buffer'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_picker.sv":84)
+Compiling module 'audio_sample_packet(SAMPLING_FREQUENCY=4'b0010,WORD_LENGTH=4'b0010)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\audio_sample_packet.sv":8)
+WARN  (EX3780) : Using initial value of 'CHANNEL_LEFT' since it is never assigned("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\audio_sample_packet.sv":63)
+WARN  (EX3780) : Using initial value of 'CHANNEL_RIGHT' since it is never assigned("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\audio_sample_packet.sv":64)
+Compiling module 'auxiliary_video_information_info_frame(VIDEO_ID_CODE=32'sb00000000000000000000000000000000)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\auxiliary_video_information_info_frame.sv":5)
+Compiling module 'source_product_description_info_frame(VENDOR_NAME="ofgod",PRODUCT_DESCRIPTION="WonderTANG OPL4",SOURCE_DEVICE_INFORMATION=8'b00000000)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\source_product_description_info_frame.sv":5)
+Compiling module 'audio_info_frame'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\audio_info_frame.sv":5)
+WARN  (EX1998) : Net 'headers[255][23]' does not have a driver("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_picker.sv":32)
+WARN  (EX1998) : Net 'subs[255][3][55]' does not have a driver("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_picker.sv":33)
+Compiling module 'packet_assembler'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_assembler.sv":4)
+Compiling module 'tmds_channel'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\tmds_channel.sv":4)
+Compiling module 'tmds_channel(CN=1)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\tmds_channel.sv":4)
+Compiling module 'tmds_channel(CN=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\tmds_channel.sv":4)
+Compiling module 'WAVE_UMA_BRIDGE(Ram=RAM_IF_HOST)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\wave_uma_bridge.sv":4)
+Compiling module 'moontang_shared_core(ENG_CE_INC=24'd392,ENG_CE_MOD=24'd625,ENG_BAUD_DIV=9'd469)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\moontang_shared_core.sv":24)
+Compiling module 'opl4fm'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4fm.v":62)
+Extracting RAM for identifier 'shadow'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4fm.v":128)
+Compiling module 'opl3'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\opl3.sv":44)
+Compiling module 'reset_sync'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\reset_sync.sv":50)
+Compiling module 'host_if'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\host_if.sv":44)
+Compiling module 'afifo(LGFIFO=6,WIDTH=10)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\afifo.v":41)
+Extracting RAM for identifier 'mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\afifo.v":108)
+WARN  (EX3791) : Expression size 8 truncated to fit in target size 7("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\afifo.v":144)
+WARN  (EX3791) : Expression size 8 truncated to fit in target size 7("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\afifo.v":166)
+Compiling module 'synchronizer(DATA_WIDTH=8)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\synchronizer.sv":23)
+Compiling module 'trick_sw_detection'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\trick_sw_detection.sv":68)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\trick_sw_detection.sv":143)
+Compiling module 'synchronizer'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\synchronizer.sv":23)
+Compiling module 'clk_div(CLK_DIV_COUNT=545)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\clk_div.sv":46)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\clk_div.sv":58)
+Compiling module 'channels'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":44)
+Compiling module 'mem_multi_bank(DATA_WIDTH=8,DEPTH='h9,NUM_BANKS=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+Compiling module 'pipeline_sr(ENDING_CYCLE=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'mem_simple_dual_port_async_read(DATA_WIDTH=8,DEPTH=32'b00000000000000000000000000001001)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":48)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":61)
+Compiling module 'control_operators'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":46)
+Extracting RAM for identifier 'opreg_mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":220)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":137)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":139)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":194)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":196)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":202)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":204)
+Compiling module 'mem_multi_bank(DATA_WIDTH=8,DEPTH='h16,NUM_BANKS=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+Compiling module 'mem_simple_dual_port_async_read(DATA_WIDTH=8,DEPTH=32'b00000000000000000000000000010110)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":48)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":61)
+Compiling module 'mem_multi_bank(DATA_WIDTH=3,DEPTH='h16,NUM_BANKS=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+Compiling module 'mem_simple_dual_port_async_read(DATA_WIDTH=3,DEPTH=32'b00000000000000000000000000010110)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":48)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":61)
+WARN  (EX3005) : Unique/priority if/case is not full("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":386)
+Compiling module 'mem_multi_bank_reset(DATA_WIDTH=1,DEPTH='h9,DEFAULT_VALUE=0,NUM_BANKS=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank_reset.sv":45)
+WARN  (EX3791) : Expression size 2 truncated to fit in target size 1("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank_reset.sv":120)
+WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank_reset.sv":123)
+WARN  (EX3005) : Unique/priority if/case is not full("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank_reset.sv":125)
+Compiling module 'mem_simple_dual_port_async_read(DATA_WIDTH=1,DEPTH=32'b00000000000000000000000000001001)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":48)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":61)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'dia'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank_reset.sv":149)
+WARN  (EX3670) : Actual bit length 32 differs from formal bit length 1 for port 'dia'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank_reset.sv":149)
+Compiling module 'mem_multi_bank(DATA_WIDTH=5,DEPTH='h9,NUM_BANKS=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+Compiling module 'mem_simple_dual_port_async_read(DATA_WIDTH=5,DEPTH=32'b00000000000000000000000000001001)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":48)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":61)
+Compiling module 'mem_multi_bank(DATA_WIDTH=4,DEPTH='h9,OUTPUT_DELAY=1,NUM_BANKS=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+Compiling module 'mem_simple_dual_port(DATA_WIDTH=4,DEPTH=32'b00000000000000000000000000001001,OUTPUT_DELAY=1)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port.sv":44)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port.sv":61)
+Compiling module 'mem_multi_bank(DATA_WIDTH=1,DEPTH='h9,OUTPUT_DELAY=1,NUM_BANKS=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+Compiling module 'mem_simple_dual_port(DATA_WIDTH=1,DEPTH=32'b00000000000000000000000000001001,OUTPUT_DELAY=1)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port.sv":44)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port.sv":61)
+WARN  (EX3005) : Unique/priority if/case is not full("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":503)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":520)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":548)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":555)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":562)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":563)
+WARN  (EX3005) : Unique/priority if/case is not full("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":564)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":577)
+WARN  (EX3791) : Expression size 3 truncated to fit in target size 2("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":588)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":595)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 5("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":597)
+Compiling module 'operator'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\operator.sv":44)
+Compiling module 'pipeline_sr(ENDING_CYCLE=6)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'pipeline_sr(DATA_WIDTH=5,ENDING_CYCLE=6)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'calc_phase_inc'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_phase_inc.sv":45)
+Compiling module 'vibrato'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\vibrato.sv":45)
+WARN  (EX3791) : Expression size 14 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\vibrato.sv":74)
+Compiling module 'envelope_generator'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":47)
+Compiling module 'pipeline_sr(ENDING_CYCLE=3)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'pipeline_sr(DATA_WIDTH=5,ENDING_CYCLE=3)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'pipeline_sr(DATA_WIDTH=6,ENDING_CYCLE=3)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'pipeline_sr(DATA_WIDTH=4,ENDING_CYCLE=3)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'pipeline_sr(DATA_WIDTH=9,ENDING_CYCLE=3)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'ksl_add_rom'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\ksl_add_rom.sv":45)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 6("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\ksl_add_rom.sv":83)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\ksl_add_rom.sv":92)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\ksl_add_rom.sv":93)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\ksl_add_rom.sv":94)
+Compiling module 'mem_multi_bank(DATA_WIDTH=4,DEPTH=18,DEFAULT_VALUE=4'b1000,NUM_BANKS=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+Compiling module 'mem_simple_dual_port_async_read(DATA_WIDTH=4,DEPTH=18,DEFAULT_VALUE=4'b1000)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":48)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":61)
+WARN  (EX3005) : Unique/priority if/case is not full("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":224)
+Compiling module 'calc_envelope_shift'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_envelope_shift.sv":48)
+WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_envelope_shift.sv":130)
+WARN  (EX3791) : Expression size 3 truncated to fit in target size 2("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_envelope_shift.sv":153)
+WARN  (EX3791) : Expression size 14 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_envelope_shift.sv":183)
+Compiling module 'mem_multi_bank(DATA_WIDTH=9,DEPTH=18,DEFAULT_VALUE=511,NUM_BANKS=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+Compiling module 'mem_simple_dual_port_async_read(DATA_WIDTH=9,DEPTH=18,DEFAULT_VALUE=511)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":48)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":61)
+Compiling module 'tremolo'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\tremolo.sv":44)
+WARN  (EX3791) : Expression size 15 truncated to fit in target size 14("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\tremolo.sv":70)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 6("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\tremolo.sv":76)
+WARN  (EX3791) : Expression size 12 truncated to fit in target size 9("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":283)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 9("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":289)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 9("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":293)
+WARN  (EX3005) : Unique/priority if/case is not full("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":295)
+WARN  (EX3791) : Expression size 12 truncated to fit in target size 11("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":313)
+Compiling module 'phase_generator'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":47)
+Compiling module 'pipeline_sr(DATA_WIDTH=3,ENDING_CYCLE=6)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'pipeline_sr(DATA_WIDTH=13,STARTING_CYCLE=2,ENDING_CYCLE=6)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'pipeline_sr(DATA_WIDTH=10,STARTING_CYCLE=4,ENDING_CYCLE=6)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+Compiling module 'mem_multi_bank(DATA_WIDTH=20,DEPTH=18,OUTPUT_DELAY=2,NUM_BANKS=2,USE_BRAM=1)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":94)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":95)
+Compiling module 'mem_simple_dual_port_bram(DATA_WIDTH=20,DEPTH=36,OUTPUT_DELAY=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_bram.sv":21)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_bram.sv":45)
+Extracting RAM for identifier 'ram_hi'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_bram.sv":61)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":192)
+Compiling module 'calc_rhythm_phase'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_rhythm_phase.sv":49)
+Compiling module 'pipeline_sr(DATA_WIDTH=3,ENDING_CYCLE=3,POR_VALUE=3'b000)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+WARN  (EX3791) : Expression size 13 truncated to fit in target size 10("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":204)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":209)
+Compiling module 'opl3_log_sine_lut'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\opl3_log_sine_lut.sv":49)
+WARN  (EX3791) : Expression size 15 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":233)
+Compiling module 'opl3_exp_lut'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\opl3_exp_lut.sv":49)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":246)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":247)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 13("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":253)
+Compiling module 'mem_multi_bank(DATA_WIDTH=26,DEPTH=18,OUTPUT_DELAY=1,NUM_BANKS=2)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+Compiling module 'mem_simple_dual_port(DATA_WIDTH=26,DEPTH=18,OUTPUT_DELAY=1)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port.sv":44)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port.sv":61)
+Compiling module 'pipeline_sr(DATA_WIDTH=26,STARTING_CYCLE=2,ENDING_CYCLE=6)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\pipeline_sr.sv":44)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 22("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\operator.sv":212)
+Compiling module 'mem_multi_bank(DATA_WIDTH=13,DEPTH=18,OUTPUT_DELAY=1,NUM_BANKS=2,USE_BRAM=1)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":44)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":94)
+WARN  (EX3791) : Expression size 7 truncated to fit in target size 6("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":95)
+Compiling module 'mem_simple_dual_port_bram(DATA_WIDTH=13,DEPTH=36)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_bram.sv":21)
+Extracting RAM for identifier 'ram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_bram.sv":45)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":196)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 15("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":211)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 20("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":252)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 20("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":258)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":281)
+WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":283)
+WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":297)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 20("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":335)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 20("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":341)
+WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":356)
+WARN  (EX3005) : Unique/priority if/case is not full("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":364)
+WARN  (EX3791) : Expression size 20 truncated to fit in target size 16("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":380)
+WARN  (EX3791) : Expression size 20 truncated to fit in target size 16("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\channels.sv":387)
+Compiling module 'dac_prep'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\dac_prep.sv":44)
+Compiling module 'leds'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\leds.sv":44)
+Compiling module 'timers'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timers.sv":44)
+Compiling module 'timer(TICK_COUNT=2160)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timer.sv":44)
+Compiling module 'edge_detector'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\edge_detector.sv":50)
+WARN  (EX3791) : Expression size 13 truncated to fit in target size 12("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timer.sv":94)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timer.sv":106)
+Compiling module 'timer(TICK_COUNT=8640)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timer.sv":44)
+WARN  (EX3791) : Expression size 15 truncated to fit in target size 14("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timer.sv":94)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\timer.sv":106)
+Compiling module 'opl4_pcm(CE_INC=24'b000000000000000110001000,CE_MOD=24'b000000000000001001110001,DBG_BAUD_DIV=9'b111010101)'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4_pcm.v":37)
+Extracting RAM for identifier 'lb_mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4_pcm.v":496)
+Extracting RAM for identifier 'sl_mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4_pcm.v":507)
+Extracting RAM for identifier 'sl_hi'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4_pcm.v":508)
+Extracting RAM for identifier 'sl_stride'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4_pcm.v":510)
+Extracting RAM for identifier 'pfq'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4_pcm.v":559)
+Extracting RAM for identifier 'rf_mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\opl4_pcm.v":868)
+Compiling module 'YMF278B'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":16)
+WARN  (EX3780) : Using initial value of '_sv2v_0' since it is never assigned("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":46)
+WARN  (EX3780) : Using initial value of 'SO0_NEXT' since it is never assigned("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":491)
+Extracting RAM for identifier 'sa_mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1128)
+Extracting RAM for identifier 'rt_mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1258)
+WARN  (EX3780) : Using initial value of 'si' since it is never assigned("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1130)
+WARN  (EX3780) : Using initial value of 'qi' since it is never assigned("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1137)
+WARN  (EX3780) : Using initial value of 'ri' since it is never assigned("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1260)
+WARN  (EX3780) : Using initial value of 'ri' since it is never assigned("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1266)
+WARN  (EX3780) : Using initial value of '_sv2v_0' since it is never assigned("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1356)
+WARN  (EX3791) : Expression size 11 truncated to fit in target size 10("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":199)
+Compiling module 'OPL4_KEY_RAM'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1358)
+Extracting RAM for identifier 'mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1372)
+Compiling module 'OPL4_LFO_RAM'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1407)
+Extracting RAM for identifier 'mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1421)
+Extracting RAM for identifier 'mem_hi'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1422)
+Compiling module 'OPL4_SO_RAM'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1441)
+Extracting RAM for identifier 'mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1455)
+Compiling module 'OPL4_PHASE_RAM'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1381)
+Extracting RAM for identifier 'mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1395)
+Compiling module 'OPL4_EVOL_RAM'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1467)
+Extracting RAM for identifier 'mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1481)
+Compiling module 'OPL4_TL_RAM'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1493)
+Extracting RAM for identifier 'mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1507)
+Compiling module 'OPL4_REG_RAM'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1519)
+Extracting RAM for identifier 'mem'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":1535)
+Compiling module 'wave_sdram'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\wave_sdram.v":23)
+Compiling module 'yrw801_loader'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\yrw801_loader.v":36)
+Compiling module 'flash'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\flash_rw.v":38)
+WARN  (EX3780) : Using initial value of 'command' since it is never assigned("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\flash_rw.v":130)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 9("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\flash_rw.v":210)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 9("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\flash_rw.v":227)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\flash_rw.v":515)
+Compiling module 'i2s_feed'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\src\i2s_feed.v":21)
+Compiling module 'I2S_AUDIO_TX'("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\peripheral\sound\i2s_audio_tx.sv":45)
+NOTE  (EX0101) : Current top module is "WONDER_OPL4_V9990_TOP"
+WARN  (EX0200) : Property "syn_ramstyle" set invalid for "mem_simple_dual_port_async_read(DATA_WIDTH=8,DEPTH=32'b00000000000000000000000000001001)"("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_simple_dual_port_async_read.sv":48)
+[5%] Running netlist conversion ...
+WARN  (CV0016) : Input TF_DAT0 is unused("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\combined_top.sv":93)
+WARN  (CV0016) : Input UART_RX is unused("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\combined_top.sv":99)
+Running device independent optimization ...
+WARN  (DI0002) : Asynchronous register "RST" initial values do not match with the Gowin library, simulation mismatch possible("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":350)
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bank_num_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":626)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank_reset.sv":90)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "op_num_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":635)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bank_num_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":126)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bank_num_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_envelope_shift.sv":107)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "op_num_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_envelope_shift.sv":116)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "sample_clk_en_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_envelope_shift.sv":98)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "mem_simple_dual_port_async_read" instantiated to "perbank.bankgen[0].mem_bank" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":130)
+WARN  (NL0002) : The module "mem_simple_dual_port_async_read" instantiated to "perbank.bankgen[1].mem_bank" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":130)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "op_num_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":135)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "sample_clk_en_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\envelope_generator.sv":117)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bank_num_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":106)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bank_num_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_rhythm_phase.sv":100)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "op_num_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_rhythm_phase.sv":109)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "sample_clk_en_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\calc_rhythm_phase.sv":81)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "op_num_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":115)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "op_type_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":124)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "sample_clk_en_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\phase_generator.sv":97)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "sample_clk_en_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\control_operators.sv":617)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "pipeline_sr" instantiated to "bankb_sr" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\mem_multi_bank.sv":76)
+WARN  (NL0002) : The module "leds" instantiated to "leds" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl3\opl3.sv":98)
+WARN  (NL0002) : The module "OPL4_PHASE_RAM" instantiated to "PHASE_FRAC_RAM" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\opl4wave\ymf278b_gowin.v":473)
+WARN  (NL0002) : The module "audio_info_frame" instantiated to "audio_info_frame" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_picker.sv":142)
+WARN  (NL0002) : The module "audio_sample_packet" instantiated to "audio_sample_packet" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_picker.sv":130)
+WARN  (NL0002) : The module "auxiliary_video_information_info_frame" instantiated to "auxiliary_video_information_info_frame" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_picker.sv":136)
+WARN  (NL0002) : The module "source_product_description_info_frame" instantiated to "source_product_description_info_frame" is swept in optimizing("C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\moon\hdmi\packet_picker.sv":139)
+[95%] Generate netlist file "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\impl\gwsynthesis\wonder_opl4_v9990_hdmi_preview.vg" completed
+[100%] Generate report file "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\impl\gwsynthesis\wonder_opl4_v9990_hdmi_preview_syn.rpt.html" completed
+GowinSynthesis finish
+Reading netlist file: "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\impl\gwsynthesis\wonder_opl4_v9990_hdmi_preview.vg"
+Parsing netlist file "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\impl\gwsynthesis\wonder_opl4_v9990_hdmi_preview.vg" completed
+Processing netlist completed
+Reading constraint file: "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\rtl\src\board\wt200b\board_wt200b.cst"
+Physical Constraint parsed completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+WARN  (PR1014) : Generic routing resource will be used to clock signal 'CLK_27M_d' by the specified constraint. And then it may lead to the excessive delay or skew
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\impl\pnr\wonder_opl4_v9990_hdmi_preview.power.html" completed
+Generate file "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\impl\pnr\wonder_opl4_v9990_hdmi_preview.pin.html" completed
+Generate file "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\impl\pnr\wonder_opl4_v9990_hdmi_preview.rpt.html" completed
+Generate file "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\impl\pnr\wonder_opl4_v9990_hdmi_preview.rpt.txt" completed
+Generate file "C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-v030-preview\impl\pnr\wonder_opl4_v9990_hdmi_preview.tr.html" completed
+Tue Nov 24 19:52:30 2026
+

@@ -170,7 +170,8 @@ module WONDER_OPL4_V9990_TOP (
     VIDEO_UPSCAN #(.ENABLE_SCANLINE(0)) u_upscan (
         .RESET_n,.DCLK(CLK_TMDS_P),.IN(Video),.OUT(VideoTmds)
     );
-    BOARD_REV1_TMDS_OUT u_tmds (
+    BOARD_REV1_HDMI_AUDIO_OUT u_tmds (
+        .CLK_AUDIO_SOURCE(CLK_54M), .AUDIO_L(mix_l), .AUDIO_R(mix_r),
         .RESET_n,.IN(VideoTmds),.TMDS_READY(CLK_TMDS_READY),.CLK_S(CLK_TMDS_S),
         .CLK_P(CLK_TMDS_P),.TMDS_CLKP(tmds_clk_p),.TMDS_CLKN(tmds_clk_n),
         .TMDS_DATAP(tmds_data_p),.TMDS_DATAN(tmds_data_n)
@@ -187,7 +188,7 @@ module WONDER_OPL4_V9990_TOP (
     wire [15:0] wave_rdata;
     wire opl_rd_active,opl_wait_n,opl_int_n,por_n,bus_alive;
     wire loaded,load_error,bad_image;
-    wire signed [15:0] mix_mono;
+    wire signed [15:0] mix_mono, mix_l, mix_r;
     WAVE_UMA_BRIDGE u_wave_bridge (
         .CLK(CLK_BASE),.RESET_n,.req(wave_req),.we(wave_we),.addr(wave_addr),
         .wdata(wave_wdata),.rdata(wave_rdata),.done(wave_done),.timeout(mem_timeout),.Ram(UmaRam[0])
@@ -199,7 +200,7 @@ module WONDER_OPL4_V9990_TOP (
         .iorq_n(io_n),.rd_n,.wr_n,.m1_n,.addr,.din,.slot_reset_n(slot_rst),.slot_clk,
         .rd_data(opl_rd_data),.rd_active(opl_rd_active),.wait_n(opl_wait_n),.int_n(opl_int_n),
         .bus_reset_n(),.clk_alive(bus_alive),.fm_l(),.fm_r(),.wave_l(),.wave_r(),
-        .mix_l(),.mix_r(),.mix_mono,.y8950_vu(),.sample_used_gray(),
+        .mix_l,.mix_r,.mix_mono,.y8950_vu(),.sample_used_gray(),
         .sdram_init_busy(!sdram_ready),.wl_done(loaded),.wl_error(load_error),.wl_badimg(bad_image),
         .sd_timeout(mem_timeout),.dbg_tx(UART_TX),.mspi_cs,.mspi_sclk,.mspi_miso,.mspi_mosi,
         .ext_req(wave_req),.ext_we(wave_we),.ext_addr(wave_addr),.ext_wdata(wave_wdata),

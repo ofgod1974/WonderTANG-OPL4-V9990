@@ -1,3 +1,9 @@
+> **Variante locale 0.3.0-hdmi-preview1 — OPL4 stereo su HDMI.**
+> Base v0.2.0 / Versione 1. Non ancora validata sulla cartuccia.
+> Vedere [progetto HDMI e verifiche](docs/hdmi-preview.md).
+> La documentazione v0.2.0 sotto descrive la base; gli esiti hardware della
+> Versione 1 non costituiscono una prova del nuovo trasmettitore HDMI.
+
 # WonderTANG OPL4 + V9990 (experimental)
 
 Integration of MoonTANG OPL4 sound and tnCartWonder/Tiny9990 graphics on a
@@ -5,15 +11,15 @@ WonderTANG 2.0b / 2.02b with Tang Nano 20K (GW2AR-LV18QN88C8/I7).
 
 **Work in progress. Hardware compatibility is incomplete. This is not a stable release.**
 
-- Tiny9990 graphics with command engine, DVI video through the HDMI connector.
+- Tiny9990 graphics with command engine, HDMI video using the existing 27 MHz raster.
 - OPL4 FM + PCM, 2 MiB YRW801 wave ROM plus 2 MiB sample RAM.
-- Mono audio through J3 / MSX SOUNDIN; no HDMI audio.
+- OPL4 stereo PCM audio over HDMI (16 bit / 48 kHz), plus the existing mono J3 / MSX SOUNDIN output.
 - No Nextor, memory mapper, SCC, OPLL or MSX-Audio in this build.
 - Boot and storage provided by a separate cartridge, such as Pico+.
 
-## Version 0.2.0 - tested "Versione 1"
+## Baseline and rollback: version 0.2.0 / tested "Versione 1"
 
-This is the **flag-only** build tested by the project owner. Download
+The previous v0.2.0 release is the **flag-only** build tested by the project owner. Download
 [`wonder_opl4_v9990_v0.2.0.fs`](firmware/wonder_opl4_v9990_v0.2.0.fs)
 and verify [SHA256SUMS](firmware/SHA256SUMS).
 It fixes the Tiny9990 command-completion flag; it retains the previous UMA
@@ -51,7 +57,8 @@ This integration builds on the work of the following authors and projects:
 | **Jokin Miragaia (antxiko)** — mangOPL4 | Gowin adaptations and the OPL3/MoonSound cartridge wrapper inherited through MoonTANG. |
 | **srg320** — [Arcade-PsikyoSH2_MiSTer](https://github.com/srg320/Arcade-PsikyoSH2_MiSTer) | YMF278B PCM/wavetable engine, derived from MAME's ymf278b implementation by **R. Belmont, Olivier Galibert and hap**. |
 | **Dan Gisselquist** — Gisselquist Technology | Asynchronous FIFO used by the FM host interface. |
-| **Gowin Semiconductor** and **Sipeed** | Gowin FPGA primitives and the vendor DVI_TX IP carried by tnCartWonder; Tang Nano 20K hardware and tool support. |
+| **Sameer Puri** — [hdl-util/hdmi](https://github.com/hdl-util/hdmi), via MoonTANG | HDMI packetization, BCH, InfoFrames, IEC 60958 and TMDS/TERC4 coding. MIT license retained in `LICENSES/HDMI-MIT.txt`; local adaptations documented in `docs/hdmi-preview.md`. |
+| **Gowin Semiconductor** and **Sipeed** | Gowin FPGA primitives (including OSER10 and TLVDS_OBUF), Tang Nano 20K hardware and tool support. The inherited DVI_TX IP remains in the source tree but is not compiled in this HDMI variant. |
 
 Original source notices and license texts are retained in the files and in
 [LICENSES](LICENSES/). The integration changes are described below under
@@ -62,11 +69,16 @@ For the inherited component history, see the [MoonTANG credits at our starting
 revision](https://github.com/Papipapito/MoonTANG/blob/b2770265d02cdf30c721a8ace12793e63ec6e776/CREDITS.md)
 and the preserved [third-party notices](LICENSES/MoonTANG-third-party.md).
 Those notices also cover other MoonTANG builds: this combined build uses the
-tnCart SDRAM/UMA controller and Gowin DVI_TX; the separate MoonTANG HDMI-audio,
-MSX-Audio and alternate-board components are outside this build.
+tnCart SDRAM/UMA controller and adapted MoonTANG/hdl-util HDMI packet modules.
+The autonomous HDMI raster and upstream serializer are not used; MSX-Audio and
+alternate-board components are outside this build.
 
 
-## Current validation and known problems
+## Current HDMI validation
+
+**No HDMI bitstream is distributed while timing validation is pending.** The HDMI variant has no hardware test results yet. See [HDMI implementation and verification](docs/hdmi-preview.md) and [programming / rollback instructions](docs/prova-hdmi.md). The original v0.2.0 constraints are retained; clock-domain handshake correctness and receiver compatibility require separate review and hardware testing.
+
+## Baseline validation and known problems
 
 Version 0.2.0: Gowin 1.9.12, placement 2 / routing 0. The analyzed paths have
 zero setup and hold violations, with **0.009 ns minimum setup slack**.
@@ -107,24 +119,27 @@ Install Gowin FPGA Designer with a valid license. From the repository root:
 gw_sh build.tcl
 ```
 
-The expected output is `impl/pnr/wonder_opl4_v9990_flagfix.fs`. Check the new timing and
+The expected output is `impl/pnr/wonder_opl4_v9990_hdmi_preview.fs`. Check the new timing and
 resource reports for each build; do not reuse an old output after a failed build.
 
 The tested prebuilt image is in `firmware/`, with its SHA-256 checksum.
 For publication, the original `wonder_opl4_v9990_flagfix.fs` was renamed to
 `wonder_opl4_v9990_v0.2.0.fs` without changing any bytes.
-Detailed Italian instructions: [build and test](docs/build-and-test.it.md).
+Current Italian instructions: [HDMI test and rollback](docs/prova-hdmi.md).
+The [older build guide](docs/build-and-test.it.md) describes the v0.2.0 baseline.
 Reports are in `reports/`; BASIC checks are in `test-msx/`.
 The Python tests in `tests/` check arithmetic equivalence of the FIFO and envelope
 optimizations. The completion-flag test checks the actual source expression
-against its truth table. These checks are not full RTL simulation or hardware validation.
+against its truth table. These older checks do not simulate the full FPGA. The new `hdmi_audio_tb.sv` regression simulates the HDMI wrapper and packet logic with output-primitive stubs; it is also not a full-system or physical HDMI test.
 
 **YRW801 ROM is not included.** The firmware expects a user-supplied 2,097,152-byte
 image in SPI flash at byte offset `0x200000`. The FPGA bitstream starts at `0x000000`.
 SDRAM addresses are managed by the FPGA and are not Programmer flash addresses.
-The flash log must show the wave ROM starting at `0x200000`, not `0x020000`.
+Check the saved Programmer Start Address (`0x0200000`, equivalently `0x200000`); do not infer it from the shortened address formatting in the log.
 
 ## Integration changes
+
+- HDMI preview: externally timed HDMI packet insertion, 48 kHz stereo handshake from the existing OPL4 mixer, fixed N/CTS, reset-safe audio buffers and packet-completion-driven IEC counter. Analog audio, video front end, memory map and UMA remain unchanged.
 
 - Version 0.2.0: P#6.CE uses `CE_save | STATUS.CE_intr`, separating command completion from P#5 command-busy status.
 
@@ -136,7 +151,7 @@ The flash log must show the wave ROM starting at `0x200000`, not `0x020000`.
 - FIFO pointers and shared read/write rotations reduce video logic usage.
 - Envelope product replaced with equivalent shifts for table values 0, 1, 2, 4 and 8.
 
-The delivered candidate uses a 54 MHz PCM engine with clock enable 392/625
+Both the baseline and HDMI preview use a 54 MHz PCM engine with clock enable 392/625
 (33.8688 MHz effective). Alternative clock / FSM experiments are not included.
 
 ## Licensing

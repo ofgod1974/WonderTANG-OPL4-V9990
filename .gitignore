@@ -12,3 +12,6 @@ yrw801*
 YRW801*
 *.rom
 *.ROM
+
+/sim-obj/
+/sim-final/

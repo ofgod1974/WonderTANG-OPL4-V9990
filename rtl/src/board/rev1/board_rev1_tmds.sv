@@ -36,7 +36,7 @@
 /***********************************************************************
  * rev1 基板用 TMDS 出力モジュール
  ***********************************************************************/
-module BOARD_REV1_TMDS_OUT #(
+module BOARD_REV1_HDMI_AUDIO_OUT #(
     parameter           V_ACTIVE = 480,
     parameter           V_SYNC = 2,
     parameter           V_BACKPORCH = 33,
@@ -45,6 +45,8 @@ module BOARD_REV1_TMDS_OUT #(
     parameter           H_BACKPORCH = 7
 )(
     input  wire         RESET_n,
+    input wire CLK_AUDIO_SOURCE,
+    input wire signed [15:0] AUDIO_L, AUDIO_R,
     VIDEO_IF.IN         IN,
 
     input  wire         TMDS_READY,
@@ -161,22 +163,64 @@ module BOARD_REV1_TMDS_OUT #(
     /***************************************************************
      * TMDS へ出力
      ***************************************************************/
-    DVI_TX_Top DVI_TX_Top_inst
-    (
-        .I_rst_n        (TMDS_READY          ),
-        .I_serial_clk   (CLK_S               ),
-        .I_rgb_clk      (CLK_P               ),
-        .I_rgb_vs       (vs                  ),
-        .I_rgb_hs       (hs                  ),
-        .I_rgb_de       (de                  ), 
-        .I_rgb_r        (delay_r[DLY_COUNT-1]),
-        .I_rgb_g        (delay_g[DLY_COUNT-1]),  
-        .I_rgb_b        (delay_b[DLY_COUNT-1]),  
-        .O_tmds_clk_p   (TMDS_CLKP           ),
-        .O_tmds_clk_n   (TMDS_CLKN           ),
-        .O_tmds_data_p  (TMDS_DATAP          ),
-        .O_tmds_data_n  (TMDS_DATAN          )
+    wire reset = !TMDS_READY || !RESET_n;
+    wire [15:0] audio_words [1:0];
+    wire audio_enable;
+    HDMI_AUDIO_CDC u_audio (
+        .clk_source(CLK_AUDIO_SOURCE), .clk_pixel(CLK_P), .reset,
+        .source_l(AUDIO_L), .source_r(AUDIO_R),
+        .sample_word(audio_words), .sample_enable(audio_enable)
     );
+    // Original 855-pixel line: active 68..787; one island fits in blanking.
+    // Keep these signals registered together with the original DE and syncs.
+    logic di = 0, di_guard = 0, di_pre = 0, v_guard = 0, v_pre = 0;
+    wire active_line = v_cnt >= V_SYNC+V_BACKPORCH && v_cnt < V_SYNC+V_BACKPORCH+V_ACTIVE;
+    always_ff @(posedge CLK_P) begin
+        di <= !reset && h_cnt >= 802 && h_cnt < 834;
+        di_guard <= !reset && ((h_cnt >= 800 && h_cnt < 802) || (h_cnt >= 834 && h_cnt < 836));
+        di_pre <= !reset && h_cnt >= 792 && h_cnt < 800;
+        v_guard <= !reset && active_line && h_cnt >= 66 && h_cnt < 68;
+        v_pre <= !reset && active_line && h_cnt >= 58 && h_cnt < 66;
+    end
+    wire [23:0] header;
+    wire [55:0] sub [3:0];
+    wire [8:0] packet_data;
+    wire [4:0] packet_counter;
+    // Select before payload begins; header/body remain stable through ECC.
+    packet_picker #(.VIDEO_ID_CODE(0), .VIDEO_RATE(27.0e6),
+        .AUDIO_RATE(48000), .AUDIO_BIT_WIDTH(16),
+        .VENDOR_NAME("ofgod"), .PRODUCT_DESCRIPTION("WonderTANG OPL4")) u_picker (
+        .clk_pixel(CLK_P), .reset, .audio_sample_enable(audio_enable),
+        .packet_done(di && packet_counter == 31),
+        .video_field_end(h_cnt == 788 && v_cnt == 514),
+        .packet_enable(!reset && h_cnt == 800), .packet_pixel_counter(packet_counter),
+        .audio_sample_word(audio_words), .aspect_16_9(1'b0), .header, .sub
+    );
+    packet_assembler u_packet (.clk_pixel(CLK_P), .reset,
+        .data_island_period(di), .header, .sub, .packet_data, .counter(packet_counter));
+    logic [2:0] mode = 0;
+    logic [23:0] rgb = 0;
+    logic [5:0] control_data = 0;
+    logic [11:0] island_data = 0;
+    always_ff @(posedge CLK_P) begin
+        mode <= reset ? 3'd0 : di_guard ? 3'd4 : di ? 3'd3 : v_guard ? 3'd2 : de ? 3'd1 : 3'd0;
+        rgb <= {delay_r[0],delay_g[0],delay_b[0]};
+        control_data <= reset ? 6'd0 : {1'b0,di_pre,1'b0,v_pre|di_pre,vs,hs};
+        island_data <= {packet_data[8:1],1'b1,packet_data[0],vs,hs};
+    end
+    wire [9:0] symbols [2:0];
+    for (genvar ch = 0; ch < 3; ch++) begin : encode
+        tmds_channel #(.CN(ch)) u_encode (.clk_pixel(CLK_P),
+            .video_data(rgb[ch*8+:8]), .data_island_data(island_data[ch*4+:4]),
+            .control_data(control_data[ch*2+:2]), .mode, .tmds(symbols[ch]));
+        wire serial;
+        OSER10 u_ser (.Q(serial), .PCLK(CLK_P), .FCLK(CLK_S), .RESET(reset),
+            .D0(symbols[ch][0]), .D1(symbols[ch][1]), .D2(symbols[ch][2]),
+            .D3(symbols[ch][3]), .D4(symbols[ch][4]), .D5(symbols[ch][5]),
+            .D6(symbols[ch][6]), .D7(symbols[ch][7]), .D8(symbols[ch][8]), .D9(symbols[ch][9]));
+        TLVDS_OBUF u_buf (.I(serial), .O(TMDS_DATAP[ch]), .OB(TMDS_DATAN[ch]));
+    end
+    TLVDS_OBUF u_clkbuf (.I(CLK_P), .O(TMDS_CLKP), .OB(TMDS_CLKN));
 
 endmodule
 

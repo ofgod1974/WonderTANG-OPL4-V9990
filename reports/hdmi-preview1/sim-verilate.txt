@@ -1,0 +1,142 @@
+%Warning-TIMESCALEMOD: rtl/src/peripheral/video\video.sv:36:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   36 | package VIDEO;
+      |         ^~~~~
+                       tests\hdmi_audio_tb.sv:3:8: ... Location of module with timescale
+    3 | module OSER10(input PCLK,FCLK,RESET,D0,D1,D2,D3,D4,D5,D6,D7,D8,D9,output Q);
+      |        ^~~~~~
+                       ... For warning description see https://verilator.org/warn/TIMESCALEMOD?v=0.000
+                       ... Use "/* verilator lint_off TIMESCALEMOD */" and lint_on around source to disable this message.
+%Warning-TIMESCALEMOD: rtl/src\hdmi_audio_cdc.sv:6:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | module HDMI_AUDIO_CDC (
+      |        ^~~~~~~~~~~~~~
+                       tests\hdmi_audio_tb.sv:3:8: ... Location of module with timescale
+    3 | module OSER10(input PCLK,FCLK,RESET,D0,D1,D2,D3,D4,D5,D6,D7,D8,D9,output Q);
+      |        ^~~~~~
+%Warning-TIMESCALEMOD: rtl/src/board/rev1\board_rev1_tmds.sv:39:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   39 | module BOARD_REV1_HDMI_AUDIO_OUT #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       tests\hdmi_audio_tb.sv:3:8: ... Location of module with timescale
+    3 | module OSER10(input PCLK,FCLK,RESET,D0,D1,D2,D3,D4,D5,D6,D7,D8,D9,output Q);
+      |        ^~~~~~
+%Warning-TIMESCALEMOD: rtl/src/board/rev1\board_rev1_tmds.sv:221:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  221 | module BOARD_REV1_TMDS_OUT_DELAY (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       tests\hdmi_audio_tb.sv:3:8: ... Location of module with timescale
+    3 | module OSER10(input PCLK,FCLK,RESET,D0,D1,D2,D3,D4,D5,D6,D7,D8,D9,output Q);
+      |        ^~~~~~
+%Warning-TIMESCALEMOD: moon/hdmi\tmds_channel.sv:4:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    4 | module tmds_channel
+      |        ^~~~~~~~~~~~
+                       tests\hdmi_audio_tb.sv:3:8: ... Location of module with timescale
+    3 | module OSER10(input PCLK,FCLK,RESET,D0,D1,D2,D3,D4,D5,D6,D7,D8,D9,output Q);
+      |        ^~~~~~
+%Warning-TIMESCALEMOD: moon/hdmi\audio_packet_fifo.sv:5:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    5 | module HDMI_AUDIO_PACKET_FIFO (
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       tests\hdmi_audio_tb.sv:3:8: ... Location of module with timescale
+    3 | module OSER10(input PCLK,FCLK,RESET,D0,D1,D2,D3,D4,D5,D6,D7,D8,D9,output Q);
+      |        ^~~~~~
+%Warning-TIMESCALEMOD: moon/hdmi\packet_stream.sv:6:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | module HDMI_PACKET_STREAM (
+      |        ^~~~~~~~~~~~~~~~~~
+                       tests\hdmi_audio_tb.sv:3:8: ... Location of module with timescale
+    3 | module OSER10(input PCLK,FCLK,RESET,D0,D1,D2,D3,D4,D5,D6,D7,D8,D9,output Q);
+      |        ^~~~~~
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:34:25: Operator ADD expects 4 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   34 |     N1D = video_data[0] + video_data[1] + video_data[2] + video_data[3] + video_data[4] + video_data[5] + video_data[6] + video_data[7];
+      |                         ^
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=0.000
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:34:25: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   34 |     N1D = video_data[0] + video_data[1] + video_data[2] + video_data[3] + video_data[4] + video_data[5] + video_data[6] + video_data[7];
+      |                         ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:34:41: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   34 |     N1D = video_data[0] + video_data[1] + video_data[2] + video_data[3] + video_data[4] + video_data[5] + video_data[6] + video_data[7];
+      |                                         ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:34:57: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   34 |     N1D = video_data[0] + video_data[1] + video_data[2] + video_data[3] + video_data[4] + video_data[5] + video_data[6] + video_data[7];
+      |                                                         ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:34:73: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   34 |     N1D = video_data[0] + video_data[1] + video_data[2] + video_data[3] + video_data[4] + video_data[5] + video_data[6] + video_data[7];
+      |                                                                         ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:34:89: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   34 |     N1D = video_data[0] + video_data[1] + video_data[2] + video_data[3] + video_data[4] + video_data[5] + video_data[6] + video_data[7];
+      |                                                                                         ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:34:105: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                      : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   34 |     N1D = video_data[0] + video_data[1] + video_data[2] + video_data[3] + video_data[4] + video_data[5] + video_data[6] + video_data[7];
+      |                                                                                                         ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:34:121: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                      : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   34 |     N1D = video_data[0] + video_data[1] + video_data[2] + video_data[3] + video_data[4] + video_data[5] + video_data[6] + video_data[7];
+      |                                                                                                                         ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:35:17: Operator ADD expects 4 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   35 |     case(q_m[0] + q_m[1] + q_m[2] + q_m[3] + q_m[4] + q_m[5] + q_m[6] + q_m[7])
+      |                 ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:35:17: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   35 |     case(q_m[0] + q_m[1] + q_m[2] + q_m[3] + q_m[4] + q_m[5] + q_m[6] + q_m[7])
+      |                 ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:35:26: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   35 |     case(q_m[0] + q_m[1] + q_m[2] + q_m[3] + q_m[4] + q_m[5] + q_m[6] + q_m[7])
+      |                          ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:35:35: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   35 |     case(q_m[0] + q_m[1] + q_m[2] + q_m[3] + q_m[4] + q_m[5] + q_m[6] + q_m[7])
+      |                                   ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:35:44: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   35 |     case(q_m[0] + q_m[1] + q_m[2] + q_m[3] + q_m[4] + q_m[5] + q_m[6] + q_m[7])
+      |                                            ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:35:53: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   35 |     case(q_m[0] + q_m[1] + q_m[2] + q_m[3] + q_m[4] + q_m[5] + q_m[6] + q_m[7])
+      |                                                     ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:35:62: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   35 |     case(q_m[0] + q_m[1] + q_m[2] + q_m[3] + q_m[4] + q_m[5] + q_m[6] + q_m[7])
+      |                                                              ^
+%Warning-WIDTHEXPAND: moon/hdmi\tmds_channel.sv:35:71: Operator ADD expects 4 bits on the RHS, but RHS's SEL generates 1 bits.
+                                                     : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   35 |     case(q_m[0] + q_m[1] + q_m[2] + q_m[3] + q_m[4] + q_m[5] + q_m[6] + q_m[7])
+      |                                                                       ^
+%Warning-WIDTHEXPAND: tests\hdmi_audio_tb.sv:104:35: Operator EQ expects 192 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                   : ... note: In instance 'hdmi_audio_tb'
+  104 |                   assert(sb[j][50]==((192'h0202100004>>iec_frame)&1) && sb[j][54]==((192'h0202200004>>iec_frame)&1)) else $fatal(1,"IEC channel status");
+      |                                   ^~
+%Warning-WIDTHEXPAND: tests\hdmi_audio_tb.sv:104:82: Operator EQ expects 192 bits on the LHS, but LHS's SEL generates 1 bits.
+                                                   : ... note: In instance 'hdmi_audio_tb'
+  104 |                   assert(sb[j][50]==((192'h0202100004>>iec_frame)&1) && sb[j][54]==((192'h0202200004>>iec_frame)&1)) else $fatal(1,"IEC channel status");
+      |                                                                                  ^~
+%Warning-ALWCOMBORDER: moon/hdmi\tmds_channel.sv:60:13: Always_comb variable driven after use: 'q_m'
+                                                      : ... note: In instance 'hdmi_audio_tb.dut.encode[2].u_encode'
+   60 |             q_m[i + 1] = q_m[i] ~^ video_data[i + 1];
+      |             ^~~
+                       ... For warning description see https://verilator.org/warn/ALWCOMBORDER?v=0.000
+                       ... Use "/* verilator lint_off ALWCOMBORDER */" and lint_on around source to disable this message.
+%Warning-UNSIGNED: rtl/src/board/rev1\board_rev1_tmds.sv:151:37: Comparison is constant due to unsigned arithmetic
+                                                               : ... note: In instance 'hdmi_audio_tb.dut'
+  151 |         else            hs <= h_cnt >= 0 && h_cnt < H_SYNC;
+      |                                     ^~
+                   ... For warning description see https://verilator.org/warn/UNSIGNED?v=0.000
+                   ... Use "/* verilator lint_off UNSIGNED */" and lint_on around source to disable this message.
+%Warning-UNSIGNED: rtl/src/board/rev1\board_rev1_tmds.sv:160:37: Comparison is constant due to unsigned arithmetic
+                                                               : ... note: In instance 'hdmi_audio_tb.dut'
+  160 |         else            vs <= v_cnt >= 0 && v_cnt < V_SYNC;
+      |                                     ^~
+%Warning-CASEINCOMPLETE: moon/hdmi\tmds_channel.sv:160:5: Case values incompletely covered (example pattern 0x5)
+  160 |     case (mode)
+      |     ^~~~
+                         ... For warning description see https://verilator.org/warn/CASEINCOMPLETE?v=0.000
+                         ... Use "/* verilator lint_off CASEINCOMPLETE */" and lint_on around source to disable this message.
+- V e r i l a t i o n   R e p o r t:  rev vUNKNOWN-built20260516-4e853d8
+- Verilator: Built from 0.262 MB sources in 12 modules, into 0.383 MB in 7 C++ files needing 0.001 MB
+- Verilator: Walltime 0.437 s (elab=0.046, cvt=0.263, bld=0.000); cpu 0.000 s on 1 threads; allocated 19.531 MB

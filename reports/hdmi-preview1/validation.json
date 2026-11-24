@@ -1,0 +1,233 @@
+{
+  "version": "0.3.0-hdmi-preview1",
+  "date": "2026-11-24",
+  "hardware_tested": false,
+  "baseline": "v0.2.0 / Versione 1",
+  "gowin": "1.9.12",
+  "place": 2,
+  "route": 0,
+  "min_analyzed_setup_slack_ns": 0.004,
+  "min_analyzed_hold_slack_ns": 0.06,
+  "negative_slack_endpoints": [
+    [
+      "CLK_27M",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_27M",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_3_58M",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_3_58M",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_BASE",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_BASE",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "DCLK",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "DCLK",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_TMDS_S",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_TMDS_S",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_TMDS_P",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_TMDS_P",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_5_4M",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_5_4M",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_DAC",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_DAC",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_54M",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_54M",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_FM",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_FM",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTP.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTP.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTD.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTD.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTD3.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTD3.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTP.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTP.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTD.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTD.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTD3.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTD3.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ]
+  ],
+  "resources": {
+    "Logic": {
+      "used": 19856,
+      "total": 20736
+    },
+    "Register": {
+      "used": 9816,
+      "total": 15915
+    },
+    "CLS": {
+      "used": 10281,
+      "total": 10368
+    },
+    "BSRAM": {
+      "used": 44,
+      "total": 46
+    }
+  },
+  "firmware_sha256": "fc140fe7434116ca1152b1afedb09c2fd7e960fa020a1dedaf8bb34e7bf62780",
+  "simulation_log": "PASS HDMI: packets=2099 audio=797 ACR=65 AVI=6 audioIF=6 SPD=6 videoPixels=1382400 pendingSamples=2\n- tests\\hdmi_audio_tb.sv:180: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.49\n- Verilator: $finish at 67ms; walltime 7.953 s; speed 0.000 s/s\n- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB\n",
+  "configuration_binary_bytes": 907418,
+  "yrw801_start_byte": 2097152,
+  "limits": [
+    "Inherited clock groups and I/O constraints; CDC is not proven by setup slack.",
+    "RTL simulation uses OSER10 and TLVDS_OBUF stubs.",
+    "Custom 855-pixel raster (VIC 0) requires receiver compatibility testing.",
+    "No full-system RTL simulation or hardware testing of the HDMI variant."
+  ]
+}

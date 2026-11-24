@@ -1,0 +1,5 @@
+PASS HDMI: packets=2099 audio=797 ACR=65 AVI=6 audioIF=6 SPD=6 videoPixels=1382400 pendingSamples=2
+- tests\hdmi_audio_tb.sv:180: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 67ms; walltime 7.953 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

@@ -108,7 +108,18 @@ con 2 campioni residui in coda alla fine della prova.
 Durata simulata: circa 67 ms, tre frame più una prova di reset e un altro frame.
 Questa è una verifica funzionale limitata, non una prova audio su TV.
 
-Esito place-and-route e timing: in corso.
+Place-and-route completato con Gowin 1.9.12, placement 2 / routing 0.
+Zero endpoint con slack negativo nei percorsi analizzati; minimo setup **0.004 ns**, minimo hold **0.060 ns**.
+
+| Risorsa | Utilizzo |
+|---|---|
+| Logic | 19856/20736 |
+| Register | 9816/15915 |
+| CLS | 10281/10368 |
+| BSRAM | 44/46 |
+
+Questi esiti non sostituiscono la prova sulla TV. Report completi in `reports/hdmi-preview1/`.
+
 
 ## Riduzione dell'area del generatore
 
@@ -128,5 +139,5 @@ I moduli generici HDMI upstream restano come riferimento, ma il build corrente
 compila solo il nuovo stream, la coda e `tmds_channel.sv`.
 
 Il tentativo compatto con assembler generico non rispettava ancora il timing;
-è documentato in `reports/rejected-hdmi-compact-p2r0/`. La versione a ROM è
-ancora in validazione FPGA: nessun suo `.fs` è stato distribuito.
+è documentato in `reports/rejected-hdmi-compact-p2r0/`. La versione a ROM ha superato la verifica FPGA riportata sopra; il candidato
+è disponibile per la prova fisica. Non ci sono ancora risultati sulla cartuccia.

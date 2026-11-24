@@ -76,7 +76,13 @@ alternate-board components are outside this build.
 
 ## Current HDMI validation
 
-**No HDMI bitstream is distributed while timing validation is pending.** The HDMI variant has no hardware test results yet. See [HDMI implementation and verification](docs/hdmi-preview.md) and [programming / rollback instructions](docs/prova-hdmi.md). The original v0.2.0 constraints are retained; clock-domain handshake correctness and receiver compatibility require separate review and hardware testing.
+
+The local candidate is [`wonder_opl4_v9990_hdmi_preview.fs`](firmware/wonder_opl4_v9990_hdmi_preview.fs), with [checksums](firmware/SHA256SUMS).
+Gowin placement 2 / routing 0 passes the analyzed setup/hold checks: minimum setup **0.004 ns**, minimum hold **0.060 ns**. This is a very small margin. The [validation record](reports/hdmi-preview1/validation.json) includes limits, resource counts and the functional regression result.
+Only the `.fs` changes when upgrading from v0.2.0; the YRW801 ROM stays at `0x200000`. This candidate has not been tested on the cartridge or TV and has not been published as a GitHub release.
+
+
+The HDMI variant has no hardware test results yet. See [HDMI implementation and verification](docs/hdmi-preview.md) and [programming / rollback instructions](docs/prova-hdmi.md). The original v0.2.0 constraints are retained; clock-domain handshake correctness and receiver compatibility require separate review and hardware testing.
 
 ## Baseline validation and known problems
 

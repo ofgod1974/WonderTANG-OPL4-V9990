@@ -15,9 +15,9 @@ try {
     $sources=@(
         'rtl/src/peripheral/video/video.sv', 'rtl/src/hdmi_audio_cdc.sv',
         'rtl/src/board/rev1/board_rev1_tmds.sv', 'moon/hdmi/tmds_channel.sv',
-        'moon/hdmi/audio_packet_fifo.sv', 'moon/hdmi/packet_stream.sv',  
-         
-        
+        'moon/hdmi/audio_packet_fifo.sv', 'moon/hdmi/packet_stream.sv',
+
+
          'tests/hdmi_audio_tb.sv'
     )
     foreach($staleResult in @('sim-result.log','sim-validation.json')) {

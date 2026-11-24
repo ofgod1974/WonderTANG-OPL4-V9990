@@ -10,11 +10,11 @@
     "source_prefix": "moon/"
   },
   "integration": "Experimental OPL4 + Tiny9990 for WonderTANG 2.0b / 2.02b; no Nextor",
-  "firmware_sha256": null,
+  "firmware_sha256": "fc140fe7434116ca1152b1afedb09c2fd7e960fa020a1dedaf8bb34e7bf62780",
   "gowin_version": "1.9.12",
   "place_option": 2,
   "route_option": 0,
-  "validation": "Serial HDMI packet stream, PCM FIFO and video wrapper RTL regression passed. FPGA timing validation in progress; no HDMI hardware test.",
+  "validation": "HDMI wrapper RTL regression passed; analyzed setup/hold endpoints with negative slack: zero; minimum setup 0.004 ns. No hardware test yet. See reports/hdmi-preview1/validation.json.",
   "version": "0.3.0-hdmi-preview1",
   "local_alias": "OPL4 stereo HDMI preview; original UMA and Versione 1 P6 fix",
   "firmware_file": "firmware/wonder_opl4_v9990_hdmi_preview.fs",
@@ -33,5 +33,5 @@
     "details": "docs/hdmi-preview.md",
     "packetization": "Fixed 27 MHz / stereo 48 kHz stream: static packet ROM and dynamic PCM/BCH; formats and TMDS coding derived from MoonTANG/hdl-util."
   },
-  "firmware_status": "No HDMI bitstream distributed while timing validation is pending."
+  "firmware_status": "Experimental HDMI candidate: RTL regression and analyzed timing passed; hardware testing pending."
 }

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0-hdmi-preview1 - 2026-11-24 (local experimental candidate)
+
+- Add OPL4 stereo LPCM over HDMI, 16 bit / 48 kHz, alongside existing mono SOUNDIN.
+- Preserve the v0.2.0 video front end, clocks, V9990/OPL4 engines, P6 fix, UMA and memory map.
+- Use an audio CDC handshake, block-RAM queue, static packet ROM and serial PCM/BCH generator.
+- Pass the HDMI functional regression and analyzed setup/hold timing with Gowin 1.9.12, placement 2 / routing 0: minimum setup 0.004 ns, hold 0.060 ns.
+- Record Logic 19,856/20,736, CLS 10,281/10,368, BSRAM 44/46. Hardware/TV testing remains pending.
+- Include the tested v0.2.0 rollback and unchanged YRW801 flash offset 0x200000. No external PSG/SCC capture.
+
+
 ## 0.2.0 - 2026-11-24
 
 - Publish the tested local "Versione 1" image without rebuilding or changing bytes.

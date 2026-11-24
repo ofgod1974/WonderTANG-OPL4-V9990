@@ -1,14 +1,16 @@
 {
-  "build.tcl": "5e01337636cbef29c90e5e181d1789183d2af7b906fa79587cb1a3a5617c4ca7",
+  "build.tcl": "5b71609bae981c2a5e4404b89e40c949d706c3bebb158cfebb7c1913fe477593",
   "combined.sdc": "cee7f54da1d2a9f3d0c89bd2031d714ef1e2f4f0f99cdf5eff2b48836ca445e2",
   "moon/hdmi/audio_clock_regeneration_packet.sv": "5b89873bd8bd37a1baaf1a6027ff411a283b653ab73a9161faa7f8b38e2d1d61",
   "moon/hdmi/audio_info_frame.sv": "67e2b1a5a91a5411e717e563d360879be782b344b3ce511f91755b9c4b261457",
-  "moon/hdmi/audio_packet_fifo.sv": "10811b6f5d6a8ead843ab17a52426e0021082103918a7a81188046cfbfc47a45",
+  "moon/hdmi/audio_packet_fifo.sv": "fd2a97314f030992270ef3f3c4f1df0bd772da71db90c9ffcbcce2af6c10eabd",
   "moon/hdmi/audio_sample_packet.sv": "364081e1a8ca5d90774aefed565346c1591e30384a44b91b2a0d003765b343be",
   "moon/hdmi/auxiliary_video_information_info_frame.sv": "92e50fe293831c36c790e013a95114402047f7dcff440b9f6ec8c52c6e4093d1",
   "moon/hdmi/hdmi.sv": "3691f0e188b5ea0ce3cc8b3a1cc63a075ed23cb0c4b8dcb26bff4d181d81def6",
   "moon/hdmi/packet_assembler.sv": "0b31287e145d59d9b053e354c6b7b145f546bb33b2e099165d0113bd00f79e63",
   "moon/hdmi/packet_picker.sv": "828e5db177fc8e124ffe1145e6ab0e8f8bb2f90e996cae4aee8fa9cc84f8b9c2",
+  "moon/hdmi/packet_stream.sv": "eddafa8cd46238ed81b267de75e892ab2625870c11e894ee7c6e883cacb38a23",
+  "moon/hdmi/packet_templates.mem": "063131333978b645412b0ef4915cae4678881daf0c472648f988b09d658e292f",
   "moon/hdmi/serializer.sv": "ebfdf389033f55f674eb361603f09396f6b5c3cd029068baf7aa35735b15d98c",
   "moon/hdmi/source_product_description_info_frame.sv": "1b35d31aafda97caac8afd6335f6e62bc290ec65a8a0570f206ac7d9395c2951",
   "moon/hdmi/tmds_channel.sv": "ca606c6facebf0cc4a4a0310c9d4e1ca6196919d6565177957d83dcf574cd8f1",
@@ -54,7 +56,7 @@
   "moon/src/yrw801_loader.v": "49ec1574c4730313f805213cf55e1bc380a9592dbb37c6807576b7ae466eef31",
   "rtl/src/board/board_id.sv": "6fb50dc8a98b1815e2b4dccd00ca30c65058cd76497c9bbfb727728f4d667626",
   "rtl/src/board/rev1/board_rev1_bus.sv": "88675ff34b1a3e90bf4cf30ef4926ee8276837a2390694cff2ff136881bc79fe",
-  "rtl/src/board/rev1/board_rev1_tmds.sv": "e550be8223053cfc3e962e05459a0b6175c87165810da2055b6321dd43a0ed89",
+  "rtl/src/board/rev1/board_rev1_tmds.sv": "5930bd237df2b7a0de12a6fad808cb4c9ed07515c243bee3b9fa6389837a0211",
   "rtl/src/board/rev1/dvi_tx/dvi_tx.v": "80dbcd0f1dfdd503836b827d6e54eec7854c96ace7cbc2e0b703e8e7a000783d",
   "rtl/src/board/wt200b/board_wt200b.cst": "0e40d37530365f25fe361b1e93a77a149fd6150c6129ad00759a65a1ac04dbe8",
   "rtl/src/board/wt200b/board_wt200b_clock.sv": "510c77fd1bf580ed6d0f7f4cc8f9dcb54b7219e491bbc4d56748ccf1bb1dc03c",
@@ -92,7 +94,8 @@
   "tests/check_fifo_offsets.py": "acf8e3e9d38ba7fd2eb4924524aacaedcbb465b0c56c979428f6d043f858960c",
   "tests/check_fifo_rotations.py": "85756a43eb9bf7a20d2ce7787f4dd9a4eaf320194c562cb452805b271d393659",
   "tests/check_v9990_completion_flag.py": "4aec60f65213e5dd97f1a1fccc916bb109fecc83a3bbb0349924e269bb9215e2",
+  "tests/generate_hdmi_packet_rom.py": "560a73dcf593e8f0e79fd33c3f00db5459e1eb6627fb76a6700a4d34c9b16b06",
   "tests/hdmi_audio_tb.sv": "d3016770c6e90ca26ead20a3d0cfd206e9e1ecb052e55e5029e1364afa4be73c",
-  "tests/run_hdmi_sim.ps1": "9c0847496e90d149813a075f0e03ac4ec30b076e0094ca3164b928c3e2b64486",
-  "wonder_opl4_v9990.gprj": "074b588ea73775d2e2fa06810eed943beb6049eefe7b4fffdb71349d03858737"
+  "tests/run_hdmi_sim.ps1": "30b25e3ce8d16585a0927bb311e63ef9d1f92ce0dff21b2cbcaf7955bc8b69bb",
+  "wonder_opl4_v9990.gprj": "f460267bd2a2afe9054c36bc2d9c37e4b7b7e0e3ede8d42b741c3717492dd667"
 }

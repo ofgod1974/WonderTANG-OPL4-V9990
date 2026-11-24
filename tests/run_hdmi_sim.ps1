@@ -15,16 +15,17 @@ try {
     $sources=@(
         'rtl/src/peripheral/video/video.sv', 'rtl/src/hdmi_audio_cdc.sv',
         'rtl/src/board/rev1/board_rev1_tmds.sv', 'moon/hdmi/tmds_channel.sv',
-        'moon/hdmi/audio_packet_fifo.sv', 'moon/hdmi/packet_picker.sv', 'moon/hdmi/packet_assembler.sv',
-        'moon/hdmi/audio_sample_packet.sv', 'moon/hdmi/audio_info_frame.sv',
-        'moon/hdmi/auxiliary_video_information_info_frame.sv',
-        'moon/hdmi/source_product_description_info_frame.sv', 'tests/hdmi_audio_tb.sv'
+        'moon/hdmi/audio_packet_fifo.sv', 'moon/hdmi/packet_stream.sv',  
+         
+        
+         'tests/hdmi_audio_tb.sv'
     )
     foreach($staleResult in @('sim-result.log','sim-validation.json')) {
         if(Test-Path -LiteralPath $staleResult) { Remove-Item -LiteralPath $staleResult }
     }
+    $inputFiles=$sources+@('moon/hdmi/packet_templates.mem')
     $inputHashes=[ordered]@{}
-    foreach($sourceFile in $sources) {
+    foreach($sourceFile in $inputFiles) {
         $inputHashes[$sourceFile]=(Get-FileHash -Algorithm SHA256 -LiteralPath $sourceFile).Hash.ToLowerInvariant()
     }
     if(-not $CompileOnly) {
@@ -35,7 +36,7 @@ try {
         $inputHashes | ConvertTo-Json | Set-Content -LiteralPath sim-final/generated-inputs.json -Encoding utf8
     } else {
         $generatedHashes=Get-Content -LiteralPath sim-final/generated-inputs.json -Raw | ConvertFrom-Json
-        foreach($sourceFile in $sources) {
+        foreach($sourceFile in $inputFiles) {
             if($generatedHashes.$sourceFile -ne $inputHashes[$sourceFile]) { throw "RTL changed since generation: $sourceFile" }
         }
     }

@@ -182,22 +182,15 @@ module BOARD_REV1_HDMI_AUDIO_OUT #(
         v_guard <= !reset && active_line && h_cnt >= 66 && h_cnt < 68;
         v_pre <= !reset && active_line && h_cnt >= 58 && h_cnt < 66;
     end
-    wire [23:0] header;
-    wire [55:0] sub [3:0];
     wire [8:0] packet_data;
     wire [4:0] packet_counter;
-    // Select before payload begins; header/body remain stable through ECC.
-    packet_picker #(.VIDEO_ID_CODE(0), .VIDEO_RATE(27.0e6),
-        .AUDIO_RATE(48000), .AUDIO_BIT_WIDTH(16),
-        .VENDOR_NAME("ofgod"), .PRODUCT_DESCRIPTION("WonderTANG OPL4")) u_picker (
-        .clk_pixel(CLK_P), .reset, .audio_sample_enable(audio_enable),
-        .packet_done(di && packet_counter == 31),
+    HDMI_PACKET_STREAM u_picker (
+        .clk(CLK_P), .reset, .audio_sample_enable(audio_enable),
+        .audio_sample_word(audio_words), .di,
         .video_field_end(h_cnt == 788 && v_cnt == 514),
-        .packet_enable(!reset && h_cnt == 800), .packet_pixel_counter(packet_counter),
-        .audio_sample_word(audio_words), .aspect_16_9(1'b0), .header, .sub
+        .packet_enable(!reset && h_cnt == 800),
+        .counter(packet_counter), .packet_data
     );
-    packet_assembler u_packet (.clk_pixel(CLK_P), .reset,
-        .data_island_period(di), .header, .sub, .packet_data, .counter(packet_counter));
     logic [2:0] mode = 0;
     logic [23:0] rgb = 0;
     logic [5:0] control_data = 0;

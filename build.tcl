@@ -83,12 +83,7 @@ set_option -place_option 2
 set_option -route_option 0
 add_file moon/hdmi/tmds_channel.sv
 add_file moon/hdmi/audio_packet_fifo.sv
-add_file moon/hdmi/packet_picker.sv
-add_file moon/hdmi/packet_assembler.sv
-add_file moon/hdmi/audio_sample_packet.sv
-add_file moon/hdmi/audio_info_frame.sv
-add_file moon/hdmi/auxiliary_video_information_info_frame.sv
-add_file moon/hdmi/source_product_description_info_frame.sv
+add_file moon/hdmi/packet_stream.sv
 run syn
 run pnr
 

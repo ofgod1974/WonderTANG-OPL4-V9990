@@ -13,7 +13,8 @@ module HDMI_AUDIO_PACKET_FIFO (
     logic [3:0] write_ptr = 0, read_ptr = 0;
     logic [4:0] level = 0;
     logic [31:0] read_q;
-    logic [31:0] payload [0:3];
+    // Four parallel constant-address reads: avoid replicated distributed RAM.
+    (* syn_ramstyle = "registers" *) logic [31:0] payload [0:3];
     logic collecting = 0, wait_read = 0;
     logic [1:0] read_index = 0;
     wire push = sample_enable && level < 16;

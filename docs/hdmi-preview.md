@@ -109,3 +109,24 @@ Durata simulata: circa 67 ms, tre frame più una prova di reset e un altro frame
 Questa è una verifica funzionale limitata, non una prova audio su TV.
 
 Esito place-and-route e timing: in corso.
+
+## Riduzione dell'area del generatore
+
+La versione corrente usa `packet_stream.sv` e `packet_templates.mem`, anziché
+il picker e assembler generici. ACR, AVI, Audio InfoFrame e SPD, incluso il
+loro BCH, vengono letti da una ROM interna sincronizzata con lettura anticipata
+di un pixel. Il payload PCM e il suo BCH vengono generati in serie durante
+il Data Island, con gli stessi 16 bit stereo e lo stesso formato IEC 60958.
+I quattro campioni del pacchetto sono esplicitamente implementati in registri;
+la coda da 16 campioni resta in block RAM.
+
+Il generatore riproducibile `tests/generate_hdmi_packet_rom.py --check` verifica
+la ROM. La regressione HDL include checksum, BCH, bit IEC e confronto di ogni
+campione, ed è superata anche con questo generatore. Gli hash dei sorgenti e
+della ROM simulati sono conservati in `sim-validation.json` nei report validati.
+I moduli generici HDMI upstream restano come riferimento, ma il build corrente
+compila solo il nuovo stream, la coda e `tmds_channel.sv`.
+
+Il tentativo compatto con assembler generico non rispettava ancora il timing;
+è documentato in `reports/rejected-hdmi-compact-p2r0/`. La versione a ROM è
+ancora in validazione FPGA: nessun suo `.fs` è stato distribuito.

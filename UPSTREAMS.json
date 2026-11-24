@@ -14,7 +14,7 @@
   "gowin_version": "1.9.12",
   "place_option": 2,
   "route_option": 0,
-  "validation": "HDMI wrapper/packet/FIFO RTL regression passed. FPGA timing validation in progress. No HDMI hardware test.",
+  "validation": "Serial HDMI packet stream, PCM FIFO and video wrapper RTL regression passed. FPGA timing validation in progress; no HDMI hardware test.",
   "version": "0.3.0-hdmi-preview1",
   "local_alias": "OPL4 stereo HDMI preview; original UMA and Versione 1 P6 fix",
   "firmware_file": "firmware/wonder_opl4_v9990_hdmi_preview.fs",
@@ -30,7 +30,8 @@
     "via": "Papipapito/MoonTANG",
     "via_commit": "b2770265d02cdf30c721a8ace12793e63ec6e776",
     "license_choice": "MIT",
-    "details": "docs/hdmi-preview.md"
+    "details": "docs/hdmi-preview.md",
+    "packetization": "Fixed 27 MHz / stereo 48 kHz stream: static packet ROM and dynamic PCM/BCH; formats and TMDS coding derived from MoonTANG/hdl-util."
   },
   "firmware_status": "No HDMI bitstream distributed while timing validation is pending."
 }

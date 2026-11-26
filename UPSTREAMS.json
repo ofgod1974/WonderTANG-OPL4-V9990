@@ -14,7 +14,7 @@
   "gowin_version": "1.9.12",
   "place_option": 2,
   "route_option": 0,
-  "validation": "HDMI wrapper RTL regression passed; analyzed setup/hold endpoints with negative slack: zero; minimum setup 0.004 ns. No hardware test yet. See reports/hdmi-preview1/validation.json.",
+  "validation": "HDMI functional regression and analyzed setup/hold checks passed (minimum setup 0.004 ns). Initial Monkey Island hardware test on 2026-11-26 reports instability. Build-time reports remain in reports/hdmi-preview1/; see docs/hardware-tests.md for subsequent hardware results.",
   "version": "0.3.0-hdmi-preview1",
   "local_alias": "OPL4 stereo HDMI preview; original UMA and Versione 1 P6 fix",
   "firmware_file": "firmware/wonder_opl4_v9990_hdmi_preview.fs",
@@ -33,5 +33,20 @@
     "details": "docs/hdmi-preview.md",
     "packetization": "Fixed 27 MHz / stereo 48 kHz stream: static packet ROM and dynamic PCM/BCH; formats and TMDS coding derived from MoonTANG/hdl-util."
   },
-  "firmware_status": "Experimental HDMI candidate: RTL regression and analyzed timing passed; hardware testing pending."
+  "firmware_status": "Experimental HDMI preview; hardware instability reported, root cause under investigation. v0.2.0 remains the comparison reference.",
+  "hardware_validation": {
+    "date": "2026-11-26",
+    "status": "instability_reported",
+    "software": "Monkey Island V9990/OPL4 conversion, edition/build unspecified",
+    "observations": [
+      "Initial HDMI video/audio reported by tester",
+      "Upper-scene vertical colored columns visible in supplied video",
+      "Spontaneous black screen around 27 seconds into video",
+      "Continuous whistle and black screen reported after keys to skip intro"
+    ],
+    "hdmi_cable": "Remains connected throughout; no hotplug reported",
+    "cpu_freeze_confirmed": false,
+    "root_cause_confirmed": false,
+    "same_setup_v020_comparison": "Pending for this incident"
+  }
 }

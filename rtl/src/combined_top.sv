@@ -167,7 +167,7 @@ module WONDER_OPL4_V9990_TOP (
     CARTRIDGE_V9990 u_v9990 (
         .RESET_n,.CLK(CLK_BASE),.Bus(VBus),.Ram(UmaRam[1]),.UmaClock(Uma),.Video
     );
-    VIDEO_UPSCAN #(.ENABLE_SCANLINE(0)) u_upscan (
+    VIDEO_UPSCAN #(.ENABLE_SCANLINE(0),.BLEND(0)) u_upscan (
         .RESET_n,.DCLK(CLK_TMDS_P),.IN(Video),.OUT(VideoTmds)
     );
     BOARD_REV1_HDMI_AUDIO_OUT u_tmds (

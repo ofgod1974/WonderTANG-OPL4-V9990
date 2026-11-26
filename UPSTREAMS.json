@@ -10,14 +10,14 @@
     "source_prefix": "moon/"
   },
   "integration": "Experimental OPL4 + Tiny9990 for WonderTANG 2.0b / 2.02b; no Nextor",
-  "firmware_sha256": "fc140fe7434116ca1152b1afedb09c2fd7e960fa020a1dedaf8bb34e7bf62780",
+  "firmware_sha256": "aab291ac0115f24c906dfe3e6d18663cdb3041f111a5834ac13700d94ee741ca",
   "gowin_version": "1.9.12",
   "place_option": 2,
-  "route_option": 0,
-  "validation": "HDMI functional regression and analyzed setup/hold checks passed (minimum setup 0.004 ns). Initial Monkey Island hardware test on 2026-11-26 reports instability. Build-time reports remain in reports/hdmi-preview1/; see docs/hardware-tests.md for subsequent hardware results.",
-  "version": "0.3.0-hdmi-preview1",
-  "local_alias": "OPL4 stereo HDMI preview; original UMA and Versione 1 P6 fix",
-  "firmware_file": "firmware/wonder_opl4_v9990_hdmi_preview.fs",
+  "route_option": 2,
+  "validation": "24 scaler cases and HDMI regression passed; analyzed setup/hold minimum 0.143/0.060 ns. No hardware test of preview2.",
+  "version": "0.3.0-hdmi-preview2",
+  "local_alias": "HDMI preview2; nearest-neighbor BLEND=0; original UMA and P6 fix",
+  "firmware_file": "firmware/wonder_opl4_v9990_hdmi_nearest_preview2.fs",
   "baseline": {
     "version": "0.2.0",
     "firmware_file": "firmware/wonder_opl4_v9990_v0.2.0.fs",
@@ -33,8 +33,15 @@
     "details": "docs/hdmi-preview.md",
     "packetization": "Fixed 27 MHz / stereo 48 kHz stream: static packet ROM and dynamic PCM/BCH; formats and TMDS coding derived from MoonTANG/hdl-util."
   },
-  "firmware_status": "Experimental HDMI preview; hardware instability reported, root cause under investigation. v0.2.0 remains the comparison reference.",
-  "hardware_validation": {
+  "firmware_status": "Local experimental preview2; RTL/timing passed; hardware test pending.",
+  "V9990TANG": {
+    "upstream": "https://github.com/Papipapito/V9990TANG",
+    "upstream_commit": "312e2691fe61a64373bebfea5a13d84f5693a021",
+    "upstream_blob": "bf75d4f08e60c6c835ac4ae4bf51f27cabdeeb60",
+    "upstream_file_sha256": "2529ebed51101a2d06ccc6e80dfd65cdfea45f16ba256caa29530ed21b5e8cbf",
+    "scope": "BLEND parameter and nearest-neighbor horizontal scaler, including B4 read stepping. Upstream port excludes PAL/core/bus/memory-arbitration changes; separate local sprite selector optimization is recorded here."
+  },
+  "previous_preview1_hardware_validation": {
     "date": "2026-11-26",
     "status": "instability_reported",
     "software": "Monkey Island V9990/OPL4 conversion, edition/build unspecified",
@@ -48,5 +55,18 @@
     "cpu_freeze_confirmed": false,
     "root_cause_confirmed": false,
     "same_setup_v020_comparison": "Pending for this incident"
+  },
+  "hardware_validation": {
+    "status": "pending",
+    "version": "0.3.0-hdmi-preview2",
+    "root_cause_of_preview1_confirmed": false
+  },
+  "replicate_resources": false,
+  "route_maxfan": 23,
+  "clock_route_order": 0,
+  "local_optimizations": {
+    "sprite_priority": "Balanced combinational tree, lowest-index sprite first; output registers and latency unchanged",
+    "equivalence_cases": 8454144,
+    "report": "reports/hdmi-preview2/priority-validation.json"
   }
 }

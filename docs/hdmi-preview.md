@@ -1,3 +1,6 @@
+> Documento storico della preview1. Per il candidato attuale vedere [preview2](hdmi-preview2.md).
+> La preview1 ha mostrato instabilità su Monkey Island; vedere [test hardware](hardware-tests.md).
+
 # OPL4 stereo su HDMI — variante sperimentale
 
 Base: v0.2.0 / Versione 1, commit `62f21e8171e6d0d9f75bd0d557048b7464a84044`.

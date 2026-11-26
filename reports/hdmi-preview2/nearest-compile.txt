@@ -1,0 +1,33 @@
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-preview2\sim-nearest\Vtb_video___024root__0.cpp:4957:14: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+ 4956 |         if ((vlSelfRef.tb_video__DOT__unnamedblk1__DOT__nh 
+      |              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 4957 |              == vlSelfRef.tb_video__DOT____VlemCall_0__htot_of)) {
+      |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-preview2\sim-nearest\Vtb_video___024root__0.cpp:4957:14: note: remove extraneous parentheses around the comparison to silence this warning
+ 4956 |         if ((vlSelfRef.tb_video__DOT__unnamedblk1__DOT__nh 
+      |             ~
+ 4957 |              == vlSelfRef.tb_video__DOT____VlemCall_0__htot_of)) {
+      |              ^                                                ~
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-preview2\sim-nearest\Vtb_video___024root__0.cpp:4957:14: note: use '=' to turn this equality comparison into an assignment
+ 4957 |              == vlSelfRef.tb_video__DOT____VlemCall_0__htot_of)) {
+      |              ^~
+      |              =
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-preview2\sim-nearest\Vtb_video___024root__0.cpp:4962:18: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+ 4961 |             if ((vlSelfRef.tb_video__DOT__unnamedblk1__DOT__nv 
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 4962 |                  == ((0U != vlSelfRef.tb_video__DOT__cur_pal)
+      |                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 4963 |                       ? 0x00000139U : 0x00000106U))) {
+      |                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-preview2\sim-nearest\Vtb_video___024root__0.cpp:4962:18: note: remove extraneous parentheses around the comparison to silence this warning
+ 4961 |             if ((vlSelfRef.tb_video__DOT__unnamedblk1__DOT__nv 
+      |                 ~
+ 4962 |                  == ((0U != vlSelfRef.tb_video__DOT__cur_pal)
+      |                  ^
+ 4963 |                       ? 0x00000139U : 0x00000106U))) {
+      |                                                   ~
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-preview2\sim-nearest\Vtb_video___024root__0.cpp:4962:18: note: use '=' to turn this equality comparison into an assignment
+ 4962 |                  == ((0U != vlSelfRef.tb_video__DOT__cur_pal)
+      |                  ^~
+      |                  =
+2 warnings generated.

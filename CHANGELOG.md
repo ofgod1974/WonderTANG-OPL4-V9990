@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0-hdmi-preview2 - 2026-11-26 (local experimental candidate)
+
+- Port only the V9990TANG BLEND=0 nearest-neighbor scaler, including B4 read stepping.
+- Keep stereo 16-bit / 48 kHz HDMI audio, video timings, UMA and memory map unchanged.
+- Pass 24 scaler regression cases and HDMI packet/video/audio regression.
+- Gowin analyzed setup/hold checks pass: minimum 0.143/0.060 ns.
+- Record CLS 9874/10368 (preview1: 10281); hardware validation pending.
+- Balance the sprite priority selector with 8,454,144 equivalence cases; preserve output latency and gating.
+- Preserve v0.2.0 rollback; preview1 Monkey Island instability remains documented.
+
 ## 0.3.0-hdmi-preview1 - 2026-11-24 (local experimental candidate)
 
 - Add OPL4 stereo LPCM over HDMI, 16 bit / 48 kHz, alongside existing mono SOUNDIN.

@@ -17,3 +17,10 @@ YRW801*
 /sim-final/
 
 /sim-validation.json
+
+/sim-nearest/
+/sim-final/
+/sim-priority/
+/nearest-results/
+/sim-validation.json
+/priority-validation.json

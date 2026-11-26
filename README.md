@@ -1,6 +1,6 @@
-> **Variante locale 0.3.0-hdmi-preview1 — OPL4 stereo su HDMI.**
+> **Variante locale 0.3.0-hdmi-preview2 — OPL4 stereo su HDMI.**
 > Base v0.2.0 / Versione 1. Non ancora validata sulla cartuccia.
-> Vedere [progetto HDMI e verifiche](docs/hdmi-preview.md).
+> Vedere [progetto HDMI e verifiche](docs/hdmi-preview2.md).
 > La documentazione v0.2.0 sotto descrive la base; gli esiti hardware della
 > Versione 1 non costituiscono una prova del nuovo trasmettitore HDMI.
 
@@ -39,6 +39,7 @@ of either project. Exact source revisions and firmware checksum are recorded in
 |---|---|---|
 | [herraa1/tnCartWonder](https://github.com/herraa1/tnCartWonder), itself derived from [buppu3/tnCart](https://github.com/buppu3/tnCart) | `d3a54f1b0df9e56c0d27ce1d0460f79f593d5568` | `rtl/` |
 | [Papipapito/MoonTANG](https://github.com/Papipapito/MoonTANG) | `b2770265d02cdf30c721a8ace12793e63ec6e776` | `moon/` |
+| [Papipapito/V9990TANG](https://github.com/Papipapito/V9990TANG) | `312e2691fe61a64373bebfea5a13d84f5693a021` | BLEND=0 scaler port only; local sprite priority optimization is separate |
 
 The WonderTANG hardware project is [lfantoniosi/WonderTANG](https://github.com/lfantoniosi/WonderTANG).
 Original per-file copyright and license notices are retained.
@@ -49,7 +50,7 @@ This integration builds on the work of the following authors and projects:
 
 | Author / project | Contribution used here |
 |---|---|
-| **Papipapito (Albert)** — [MoonTANG](https://github.com/Papipapito/MoonTANG) / MSXimus | Standalone OPL4 integration, PCM glue, wave-memory interface, YRW801 loader, mixer, I2S hand-off and MSX test programs. MoonTANG credits **Claude (Anthropic)** as a pair-programming co-author of that upstream port. |
+| **Papipapito (Albert)** — [MoonTANG](https://github.com/Papipapito/MoonTANG) / MSXimus | V9990TANG BLEND=0 scaler port (pinned in UPSTREAMS.json); standalone OPL4 integration, PCM glue, wave-memory interface, YRW801 loader, mixer, I2S hand-off and MSX test programs. MoonTANG credits **Claude (Anthropic)** as a pair-programming co-author of that upstream port. |
 | **Shinobu Hashimoto (buppu3)** — [tnCart](https://github.com/buppu3/tnCart) | Tiny9990 graphics, command engine, MSX bus front-end, SDRAM/UMA controller and video infrastructure. |
 | **Albert Herranz (herraa1)** — [tnCartWonder](https://github.com/herraa1/tnCartWonder) | WonderTANG port, wt200b board mapping and clocking, and I2S transmitter. |
 | **Luis Felipe Antoniosi (lfantoniosi)** — [WonderTANG](https://github.com/lfantoniosi/WonderTANG) | Cartridge hardware and pinout; the original SPI flash reader underlying MoonTANG's flash interface. |
@@ -76,13 +77,17 @@ alternate-board components are outside this build.
 
 ## Current HDMI validation
 
+Local candidate: [`wonder_opl4_v9990_hdmi_nearest_preview2.fs`](firmware/wonder_opl4_v9990_hdmi_nearest_preview2.fs).
+The scaler uses nearest-neighbor `BLEND=0` from Papipapito/V9990TANG;
+audio remains stereo 16-bit / 48 kHz. Analyzed setup/hold violations: zero;
+minimum setup 0.143 ns, hold 0.060 ns. Scaler regression: 24/24 cases;
+HDMI regression passed. [Validation and programming](docs/hdmi-preview2.md).
 
-The local candidate is [`wonder_opl4_v9990_hdmi_preview.fs`](firmware/wonder_opl4_v9990_hdmi_preview.fs), with [checksums](firmware/SHA256SUMS).
-Gowin placement 2 / routing 0 passes the analyzed setup/hold checks: minimum setup **0.004 ns**, minimum hold **0.060 ns**. This is a very small margin. The [validation record](reports/hdmi-preview1/validation.json) includes limits, resource counts and the functional regression result.
-Only the `.fs` changes when upgrading from v0.2.0; the YRW801 ROM stays at `0x200000`. An initial Monkey Island hardware test on 2026-11-26 reports graphics corruption, a spontaneous black screen and a subsequent continuous whistle. The cause is under investigation; this preview is not hardware-stable and has not been published as a GitHub release.
-
-
-The initial HDMI hardware test reports instability; see the [dated hardware record](docs/hardware-tests.md#hdmi-preview1--instability-reported-on-2026-11-26). See [HDMI implementation and verification](docs/hdmi-preview.md) and [programming / rollback instructions](docs/prova-hdmi.md). The original v0.2.0 constraints are retained; clock-domain handshake correctness and receiver compatibility require separate review and hardware testing.
+Preview2 has not been tested on the cartridge. Preview1 showed Monkey Island
+instability; see [hardware records](docs/hardware-tests.md). Stable v0.2.0 remains
+the rollback. This local candidate is not a published GitHub release.
+Only the FPGA `.fs` changes; YRW801 remains at `0x200000`.
+The local sprite priority selector is balanced without adding registers or latency; 8,454,144 equivalence cases passed.
 
 ## Baseline validation and known problems
 

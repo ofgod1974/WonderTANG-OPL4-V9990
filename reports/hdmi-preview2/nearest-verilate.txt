@@ -1,0 +1,300 @@
+%Warning-TIMESCALEMOD: rtl/src/peripheral/video\video.sv:36:9: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   36 | package VIDEO;
+      |         ^~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+                       ... For warning description see https://verilator.org/warn/TIMESCALEMOD?v=0.000
+                       ... Use "/* verilator lint_off TIMESCALEMOD */" and lint_on around source to disable this message.
+%Warning-TIMESCALEMOD: rtl/src/peripheral/video\video_upscan.sv:56:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   56 | module VIDEO_UPSCAN #(
+      |        ^~~~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: rtl/src/peripheral/video\video_upscan.sv:339:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  339 | module VIDEO_UPSCAN_STRETCH_BUFFER #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: rtl/src/peripheral/video\video_upscan.sv:997:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  997 | module VIDEO_UPSCAN_BUFFER #(
+      |        ^~~~~~~~~~~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: tests/nearest\video_upscan_orig.sv:42:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   42 | module VIDEO_UPSCAN_ORIG #(
+      |        ^~~~~~~~~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: tests/nearest\video_upscan_orig.sv:321:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  321 | module VIDEO_UPSCAN_ORIG_STRETCH_BUFFER #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: tests/nearest\video_upscan_orig.sv:880:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  880 | module VIDEO_UPSCAN_ORIG_BUFFER #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: tests/nearest\board_tmds_test.sv:39:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   39 | module BOARD_REV1_TMDS_OUT #(
+      |        ^~~~~~~~~~~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: tests/nearest\board_tmds_test.sv:184:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  184 | module BOARD_REV1_TMDS_OUT_DELAY (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: tests/nearest\board_tmds_orig.sv:39:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   39 | module BOARD_REV1_TMDS_OUT_ORIG #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: tests/nearest\board_tmds_orig.sv:184:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  184 | module BOARD_REV1_TMDS_OUT_ORIG_DELAY (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: tests/nearest\dpb_sim.sv:13:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   13 | module DPB #(
+      |        ^~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-TIMESCALEMOD: tests/nearest\dvi_tx_stub.sv:2:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    2 | module DVI_TX_Top(input I_rst_n,I_serial_clk,I_rgb_clk,I_rgb_vs,I_rgb_hs,I_rgb_de,
+      |        ^~~~~~~~~~
+                       tests/nearest\tb_video.sv:34:8: ... Location of module with timescale
+   34 | module tb_video;
+      |        ^~~~~~~~
+%Warning-WIDTHEXPAND: rtl/src/peripheral/video\video_upscan.sv:428:17: Operator CASE expects 2 bits on the Case Item, but Case Item's CONST '1'h0' generates 1 bits.
+                                                                     : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  428 |                 case (IN_LINE)
+      |                 ^~~~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=0.000
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: rtl/src/peripheral/video\video_upscan.sv:428:17: Operator CASE expects 2 bits on the Case Item, but Case Item's CONST '1'h1' generates 1 bits.
+                                                                     : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  428 |                 case (IN_LINE)
+      |                 ^~~~
+%Warning-WIDTHEXPAND: rtl/src/peripheral/video\video_upscan.sv:575:17: Operator CASE expects 2 bits on the Case Item, but Case Item's CONST '1'h0' generates 1 bits.
+                                                                     : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  575 |                 case (OUT_LINE)
+      |                 ^~~~
+%Warning-WIDTHEXPAND: rtl/src/peripheral/video\video_upscan.sv:575:17: Operator CASE expects 2 bits on the Case Item, but Case Item's CONST '1'h1' generates 1 bits.
+                                                                     : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  575 |                 case (OUT_LINE)
+      |                 ^~~~
+%Warning-WIDTHEXPAND: rtl/src/peripheral/video\video_upscan.sv:664:65: Operator COND expects 12 bits on the Conditional True, but Conditional True's CONST '2'h2' generates 2 bits.
+                                                                     : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  664 |                         R_ADDR <= R_ADDR + ((out_state == 4'h7) ? 2'd2 : 2'd1);  
+      |                                                                 ^
+%Warning-WIDTHEXPAND: rtl/src/peripheral/video\video_upscan.sv:664:65: Operator COND expects 12 bits on the Conditional False, but Conditional False's CONST '2'h1' generates 2 bits.
+                                                                     : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  664 |                         R_ADDR <= R_ADDR + ((out_state == 4'h7) ? 2'd2 : 2'd1);  
+      |                                                                 ^
+%Warning-WIDTHEXPAND: rtl/src/peripheral/video\video_upscan.sv:668:51: Operator ADD expects 12 bits on the RHS, but RHS's CONST '2'h2' generates 2 bits.
+                                                                     : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  668 |                         4'h0:    R_ADDR <= R_ADDR + 2'd2;    
+      |                                                   ^
+%Warning-WIDTHTRUNC: rtl/src/peripheral/video\video_upscan.sv:710:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 13 bits.
+                                                                    : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  710 |     wire [11:0] p2 = {4 'h0, R_DATA_P, 1'h0 };
+      |                    ^
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=0.000
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: rtl/src/peripheral/video\video_upscan.sv:711:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 14 bits.
+                                                                    : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  711 |     wire [11:0] p4 = {4 'h0, R_DATA_P, 2'h0 };
+      |                    ^
+%Warning-WIDTHTRUNC: rtl/src/peripheral/video\video_upscan.sv:712:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 15 bits.
+                                                                    : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  712 |     wire [11:0] p8 = {4 'h0, R_DATA_P, 3'h0 };
+      |                    ^
+%Warning-WIDTHTRUNC: rtl/src/peripheral/video\video_upscan.sv:727:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 13 bits.
+                                                                    : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  727 |     wire [11:0] c2 = {4 'h0, R_DATA_C, 1'h0 };
+      |                    ^
+%Warning-WIDTHTRUNC: rtl/src/peripheral/video\video_upscan.sv:728:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 14 bits.
+                                                                    : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  728 |     wire [11:0] c4 = {4 'h0, R_DATA_C, 2'h0 };
+      |                    ^
+%Warning-WIDTHTRUNC: rtl/src/peripheral/video\video_upscan.sv:729:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 15 bits.
+                                                                    : ... note: In instance 'tb_video.u_b0.u_buff_b'
+  729 |     wire [11:0] c8 = {4 'h0, R_DATA_C, 3'h0 };
+      |                    ^
+%Warning-WIDTHEXPAND: tests/nearest\video_upscan_orig.sv:409:17: Operator CASE expects 2 bits on the Case Item, but Case Item's CONST '1'h0' generates 1 bits.
+                                                               : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  409 |                 case (IN_LINE)
+      |                 ^~~~
+%Warning-WIDTHEXPAND: tests/nearest\video_upscan_orig.sv:409:17: Operator CASE expects 2 bits on the Case Item, but Case Item's CONST '1'h1' generates 1 bits.
+                                                               : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  409 |                 case (IN_LINE)
+      |                 ^~~~
+%Warning-WIDTHTRUNC: tests/nearest\video_upscan_orig.sv:481:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 13 bits.
+                                                              : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  481 |     wire [11:0] p2 = {4 'h0, R_DATA_P, 1'h0 };
+      |                    ^
+%Warning-WIDTHTRUNC: tests/nearest\video_upscan_orig.sv:482:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 14 bits.
+                                                              : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  482 |     wire [11:0] p4 = {4 'h0, R_DATA_P, 2'h0 };
+      |                    ^
+%Warning-WIDTHTRUNC: tests/nearest\video_upscan_orig.sv:483:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 15 bits.
+                                                              : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  483 |     wire [11:0] p8 = {4 'h0, R_DATA_P, 3'h0 };
+      |                    ^
+%Warning-WIDTHTRUNC: tests/nearest\video_upscan_orig.sv:498:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 13 bits.
+                                                              : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  498 |     wire [11:0] c2 = {4 'h0, R_DATA_C, 1'h0 };
+      |                    ^
+%Warning-WIDTHTRUNC: tests/nearest\video_upscan_orig.sv:499:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 14 bits.
+                                                              : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  499 |     wire [11:0] c4 = {4 'h0, R_DATA_C, 2'h0 };
+      |                    ^
+%Warning-WIDTHTRUNC: tests/nearest\video_upscan_orig.sv:500:20: Operator ASSIGNW expects 12 bits on the Assign RHS, but Assign RHS's REPLICATE generates 15 bits.
+                                                              : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  500 |     wire [11:0] c8 = {4 'h0, R_DATA_C, 3'h0 };
+      |                    ^
+%Warning-WIDTHEXPAND: tests/nearest\video_upscan_orig.sv:623:17: Operator CASE expects 2 bits on the Case Item, but Case Item's CONST '1'h0' generates 1 bits.
+                                                               : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  623 |                 case (OUT_LINE)
+      |                 ^~~~
+%Warning-WIDTHEXPAND: tests/nearest\video_upscan_orig.sv:623:17: Operator CASE expects 2 bits on the Case Item, but Case Item's CONST '1'h1' generates 1 bits.
+                                                               : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  623 |                 case (OUT_LINE)
+      |                 ^~~~
+%Warning-WIDTHEXPAND: tests/nearest\video_upscan_orig.sv:713:51: Operator ADD expects 12 bits on the RHS, but RHS's CONST '2'h2' generates 2 bits.
+                                                               : ... note: In instance 'tb_video.u_orig.u_buff_b'
+  713 |                         4'h0:    R_ADDR <= R_ADDR + 2'd2;    
+      |                                                   ^
+%Warning-WIDTHTRUNC: tests/nearest\tb_video.sv:655:33: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's VARREF 'fr_pal' generates 32 bits.
+                                                     : ... note: In instance 'tb_video.chk_b0'
+  655 |                     vt = fr_pal ? 626 : 524; dl = fr_pal ? 576 : 480; d0 = fr_pal ? 42 : 35;
+      |                                 ^
+%Warning-WIDTHTRUNC: tests/nearest\tb_video.sv:655:58: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's VARREF 'fr_pal' generates 32 bits.
+                                                     : ... note: In instance 'tb_video.chk_b0'
+  655 |                     vt = fr_pal ? 626 : 524; dl = fr_pal ? 576 : 480; d0 = fr_pal ? 42 : 35;
+      |                                                          ^
+%Warning-WIDTHTRUNC: tests/nearest\tb_video.sv:655:83: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's VARREF 'fr_pal' generates 32 bits.
+                                                     : ... note: In instance 'tb_video.chk_b0'
+  655 |                     vt = fr_pal ? 626 : 524; dl = fr_pal ? 576 : 480; d0 = fr_pal ? 42 : 35;
+      |                                                                                   ^
+%Warning-WIDTHTRUNC: tests/nearest\tb_video.sv:660:21: Logical operator IF expects 1 bit on the If, but If's VARREF 'fr_pal' generates 32 bits.
+                                                     : ... note: In instance 'tb_video.chk_b0'
+  660 |                     if (fr_pal) pal_frames++; else ntsc_frames++;
+      |                     ^~
+%Warning-WIDTHTRUNC: tests/nearest\tb_video.sv:663:29: Logical operator LOGAND expects 1 bit on the LHS, but LHS's VARREF 'verbose' generates 32 bits.
+                                                     : ... note: In instance 'tb_video.chk_b0'
+  663 |                 if (verbose && !IS_B0) $display("FRAME %s %0d empieza: modo B%0d PAL %0d IL %0d FIELD %0d; el anterior: %0d lineas, la ultima de %0d ciclos (t=%0t)",
+      |                             ^~
+%Warning-WIDTHEXPAND: rtl/src/peripheral/video\video_upscan.sv:206:36: Operator ASSIGNDLY expects 10 bits on the Assign RHS, but Assign RHS's CONST '1'h1' generates 1 bits.
+                                                                     : ... note: In instance 'tb_video.u_b0'
+  206 |         else if(in_h_rst) in_h_cnt <= 1'd1;
+      |                                    ^~
+%Warning-WIDTHEXPAND: tests/nearest\video_upscan_orig.sv:188:36: Operator ASSIGNDLY expects 10 bits on the Assign RHS, but Assign RHS's CONST '1'h1' generates 1 bits.
+                                                               : ... note: In instance 'tb_video.u_orig'
+  188 |         else if(in_h_rst) in_h_cnt <= 1'd1;
+      |                                    ^~
+%Warning-WIDTHTRUNC: tests/nearest\tb_video.sv:222:28: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's VARREF 'cur_pal' generates 32 bits.
+                                                     : ... note: In instance 'tb_video'
+  222 |             pv <= (cur_pal ? 313 : 262) - 1;
+      |                            ^
+%Warning-WIDTHTRUNC: tests/nearest\tb_video.sv:239:31: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's STRUCTSEL 'il' generates 32 bits.
+                                                     : ... note: In instance 'tb_video'
+  239 |                     fl = c.il ? !field : 1'b0;
+      |                               ^
+%Warning-WIDTHTRUNC: tests/nearest\tb_video.sv:233:36: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's VARREF 'cur_pal' generates 32 bits.
+                                                     : ... note: In instance 'tb_video'
+  233 |                 if (nv == (cur_pal ? 313 : 262)) begin
+      |                                    ^
+%Warning-WIDTHTRUNC: tests/nearest\tb_video.sv:288:33: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's VARREF 'cur_pal' generates 32 bits.
+                                                     : ... note: In instance 'tb_video'
+  288 |         flen = longint'(cur_pal ? 313 : 262) * 6840 * T_BASE;
+      |                                 ^
+%Warning-WIDTHEXPAND: tests/nearest\tb_video.sv:290:65: Operator NEGATE expects 64 bits on the LHS, but LHS's VARREF 'pallag_arg' generates 32 bits.
+                                                      : ... note: In instance 'tb_video'
+  290 |         else                pal_shift <= (flen - dt <= longint'(-pallag_arg) * T_BASE) ? nxt.pal[0] : cur_pal[0];
+      |                                                                 ^
+%Warning-WIDTHEXPAND: tests/nearest\tb_video.sv:530:37: Operator ADD expects 64 bits on the LHS, but LHS's VARREF 'frames_arg' generates 32 bits.
+                                                      : ... note: In instance 'tb_video'
+  530 |         limit = longint'(frames_arg + 3) * 313 * 6840 * T_BASE;
+      |                                     ^
+%Warning-WIDTHEXPAND: tests/nearest\tb_video.sv:561:79: Operator DIVS expects 64 bits on the RHS, but RHS's VARREF 'T_PIX' generates 32 bits.
+                                                      : ... note: In instance 'tb_video'
+  561 |                  (min_margin[0] == 64'h7FFFFFFFFFFFFFFF) ? -1 : min_margin[0] / T_PIX,
+      |                                                                               ^
+%Warning-WIDTHEXPAND: tests/nearest\tb_video.sv:562:79: Operator DIVS expects 64 bits on the RHS, but RHS's VARREF 'T_PIX' generates 32 bits.
+                                                      : ... note: In instance 'tb_video'
+  562 |                  (min_margin[1] == 64'h7FFFFFFFFFFFFFFF) ? -1 : min_margin[1] / T_PIX, margin_samples);
+      |                                                                               ^
+%Warning-UNSIGNED: tests/nearest\board_tmds_orig.sv:149:37: Comparison is constant due to unsigned arithmetic
+                                                          : ... note: In instance 'tb_video.t_orig'
+  149 |         else            hs <= h_cnt >= 0 && h_cnt < H_SYNC;
+      |                                     ^~
+                   ... For warning description see https://verilator.org/warn/UNSIGNED?v=0.000
+                   ... Use "/* verilator lint_off UNSIGNED */" and lint_on around source to disable this message.
+%Warning-UNSIGNED: tests/nearest\board_tmds_orig.sv:158:37: Comparison is constant due to unsigned arithmetic
+                                                          : ... note: In instance 'tb_video.t_orig'
+  158 |         else            vs <= v_cnt >= 0 && v_cnt < V_SYNC;
+      |                                     ^~
+%Warning-UNSIGNED: tests/nearest\board_tmds_test.sv:149:37: Comparison is constant due to unsigned arithmetic
+                                                          : ... note: In instance 'tb_video.t_b0'
+  149 |         else            hs <= h_cnt >= 0 && h_cnt < H_SYNC;
+      |                                     ^~
+%Warning-UNSIGNED: tests/nearest\board_tmds_test.sv:158:37: Comparison is constant due to unsigned arithmetic
+                                                          : ... note: In instance 'tb_video.t_b0'
+  158 |         else            vs <= v_cnt >= 0 && v_cnt < V_SYNC;
+      |                                     ^~
+%Warning-CASEINCOMPLETE: rtl/src/peripheral/video\video_upscan.sv:421:17: Case values incompletely covered (example pattern 0x3)
+  421 |                 case (IN_LINE)
+      |                 ^~~~
+                         ... For warning description see https://verilator.org/warn/CASEINCOMPLETE?v=0.000
+                         ... Use "/* verilator lint_off CASEINCOMPLETE */" and lint_on around source to disable this message.
+%Warning-CASEINCOMPLETE: rtl/src/peripheral/video\video_upscan.sv:568:17: Case values incompletely covered (example pattern 0x3)
+  568 |                 case (OUT_LINE)
+      |                 ^~~~
+%Warning-CASEINCOMPLETE: tests/nearest\video_upscan_orig.sv:402:17: Case values incompletely covered (example pattern 0x3)
+                                                                  : ... note: In instance 'tb_video.u_orig.u_buff_r'
+  402 |                 case (IN_LINE)
+      |                 ^~~~
+%Warning-CASEINCOMPLETE: tests/nearest\video_upscan_orig.sv:616:17: Case values incompletely covered (example pattern 0x3)
+                                                                  : ... note: In instance 'tb_video.u_orig.u_buff_r'
+  616 |                 case (OUT_LINE)
+      |                 ^~~~
+%Warning-ZERODLY: tests/nearest\tb_video.sv:74:37: Value of # delay control statically unknown. Assuming it can be #0.
+                                                 : ... If all # delays are non-zero at runtime,
+                                                 : ... use '--no-sched-zero-delay' for improved performance.
+                                                 : ... If a real #0 is expected at runtime,
+                                                 : ... use '--sched-zero-delay' to suppress this warning.
+   74 |         if (phase_arg % T_SER != 0) #(phase_arg % T_SER);
+      |                                     ^
+                  ... For warning description see https://verilator.org/warn/ZERODLY?v=0.000
+                  ... Use "/* verilator lint_off ZERODLY */" and lint_on around source to disable this message.
+%Warning-ZERODLY: tests/nearest\tb_video.sv:78:59: Value of # delay control statically unknown. Assuming it can be #0.
+                                                 : ... If all # delays are non-zero at runtime,
+                                                 : ... use '--no-sched-zero-delay' for improved performance.
+                                                 : ... If a real #0 is expected at runtime,
+                                                 : ... use '--sched-zero-delay' to suppress this warning.
+   78 |                 if (phase_arg - (phase_arg % T_SER) != 0) #(phase_arg - (phase_arg % T_SER));
+      |                                                           ^
+%Warning-ZERODLY: tests/nearest\tb_video.sv:538:17: Value of # delay control statically unknown. Assuming it can be #0.
+                                                  : ... If all # delays are non-zero at runtime,
+                                                  : ... use '--no-sched-zero-delay' for improved performance.
+                                                  : ... If a real #0 is expected at runtime,
+                                                  : ... use '--sched-zero-delay' to suppress this warning.
+  538 |                 #(limit);
+      |                 ^
+- V e r i l a t i o n   R e p o r t:  rev vUNKNOWN-built20260516-4e853d8
+- Verilator: Built from 0.813 MB sources in 17 modules, into 0.973 MB in 16 C++ files needing 0.001 MB
+- Verilator: Walltime 0.710 s (elab=0.070, cvt=0.413, bld=0.000); cpu 0.000 s on 1 threads; allocated 30.602 MB

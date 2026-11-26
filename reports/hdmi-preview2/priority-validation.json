@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "cases": 8454144,
+  "input_hashes": {
+    "tests/priority/priority_tree.sv": "04e31fc52338cd60b43cb84139bd72403a4bafcb3292cab184b1b2123e5e19c5",
+    "tests/priority/tb_priority.sv": "2db255dd3d55b622e721353e3a07ecb3f017b5ff1590a971ed0dc36f563ddada",
+    "rtl/src/peripheral/video/tiny9990/t9990_sprite.sv": "f5238ceddc8dae0a8584fc981e66817b09c65b63d872622d6e4552201f6670a4"
+  },
+  "log_sha256": "2fd8f7e19a8bf4ced53c3ff2cd16d20b03f2d08cfe8efe78157561b1fd552b1d",
+  "scope": "All 65536 visibility masks, all 128 payload bit-basis vectors and all-one payload; helper identical to production. No added output registers or latency. Cursor/reset/enable branches unchanged."
+}

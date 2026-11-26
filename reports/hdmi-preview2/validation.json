@@ -1,0 +1,239 @@
+{
+  "version": "0.3.0-hdmi-preview2",
+  "date": "2026-11-26",
+  "hardware_tested": false,
+  "base_commit": "389e04f",
+  "gowin": "1.9.12",
+  "place": 2,
+  "route": 2,
+  "replicate_resources": false,
+  "route_maxfan": 23,
+  "clock_route_order": 0,
+  "balanced_sprite_priority": true,
+  "priority_equivalence_cases": 8454144,
+  "min_analyzed_setup_slack_ns": 0.143,
+  "min_analyzed_hold_slack_ns": 0.06,
+  "negative_slack_endpoints": [
+    [
+      "CLK_27M",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_27M",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_3_58M",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_3_58M",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_BASE",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_BASE",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "DCLK",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "DCLK",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_TMDS_S",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_TMDS_S",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_TMDS_P",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_TMDS_P",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_5_4M",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_5_4M",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_DAC",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_DAC",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_54M",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_54M",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_FM",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "CLK_FM",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTP.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTP.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTD.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTD.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTD3.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_base/CLKOUTD3.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTP.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTP.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTD.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTD.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTD3.default_gen_clk",
+      "Setup",
+      "0.000",
+      "0"
+    ],
+    [
+      "u_clk/u_pll_tmds/CLKOUTD3.default_gen_clk",
+      "Hold",
+      "0.000",
+      "0"
+    ]
+  ],
+  "resources": {
+    "Logic": {
+      "used": 17761,
+      "total": 20736
+    },
+    "Register": {
+      "used": 9816,
+      "total": 15915
+    },
+    "CLS": {
+      "used": 9874,
+      "total": 10368
+    },
+    "BSRAM": {
+      "used": 44,
+      "total": 46
+    }
+  },
+  "firmware_sha256": "aab291ac0115f24c906dfe3e6d18663cdb3041f111a5834ac13700d94ee741ca",
+  "configuration_binary_bytes": 907418,
+  "yrw801_start_byte": 2097152,
+  "scaler_cases_passed": 24,
+  "audio": "Unchanged stereo 16-bit / 48 kHz",
+  "limitations": [
+    "No hardware validation of preview2; Monkey Island crash is not proven fixed.",
+    "Inherited clock/I/O exceptions; positive analyzed slack does not prove CDC or board stability.",
+    "NTSC B1-B4 scaler regression with DPB/DVI models; HDMI test uses serializer stubs.",
+    "Custom 855-pixel HDMI raster remains unchanged; no PAL or full-system simulation."
+  ]
+}

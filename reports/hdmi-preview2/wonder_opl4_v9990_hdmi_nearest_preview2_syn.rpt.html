@@ -1,0 +1,1847 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<title>synthesis Report</title>
+<style type="text/css">
+body { font-family: Verdana, Arial, sans-serif; font-size: 12px; }
+div#main_wrapper{ width: 100%; }
+div#content { margin-left: 350px; margin-right: 30px; }
+div#catalog_wrapper {position: fixed; top: 30px; width: 350px; float: left; }
+div#catalog ul { list-style-type: none; }
+div#catalog li { text-align: left; list-style-type:circle; color: #0084ff; margin-top: 3px; margin-bottom: 3px; }
+div#catalog a { display:inline-block; text-decoration: none; color: #0084ff; font-weight: bold; padding: 3px; }
+div#catalog a:visited { color: #0084ff; }
+div#catalog a:hover { color: #fff; background: #0084ff; }
+hr { margin-top: 30px; margin-bottom: 30px; }
+h1, h3 { text-align: center; }
+h1 {margin-top: 50px; }
+table, th, td { border: 1px solid #aaa; }
+table { border-collapse:collapse; margin-top: 10px; margin-bottom: 20px; width: 100%; }
+th, td { padding: 5px 5px 5px 5px; }
+th { color: #fff; font-weight: bold; background-color: #0084ff; }
+table.summary_table td.label { width: 24%; min-width: 200px; background-color: #dee8f4; }
+table.detail_table td.label { min-width: 100px; width: 8%;}
+</style>
+</head>
+<body>
+<div id="main_wrapper">
+<div id="catalog_wrapper">
+<div id="catalog">
+<ul>
+<li><a href="#about" style=" font-size: 16px;">Synthesis Messages</a></li>
+<li><a href="#summary" style=" font-size: 16px;">Synthesis Details</a></li>
+<li><a href="#resource" style=" font-size: 16px;">Resource</a>
+<ul>
+<li><a href="#usage" style=" font-size: 14px;">Resource Usage Summary</a></li>
+<li><a href="#utilization" style=" font-size: 14px;">Resource Utilization Summary</a></li>
+</ul>
+</li>
+<li><a href="#timing" style=" font-size: 16px;">Timing</a>
+<ul>
+<li><a href="#clock" style=" font-size: 14px;">Clock Summary</a></li>
+<li><a href="#performance" style=" font-size: 14px;">Max Frequency Summary</a></li>
+<li><a href="#detail timing" style=" font-size: 14px;">Detail Timing Paths Informations</a></li>
+</ul>
+</li>
+</ul>
+</div><!-- catalog -->
+</div><!-- catalog_wrapper -->
+<div id="content">
+<h1><a name="about">Synthesis Messages</a></h1>
+<table class="summary_table">
+<tr>
+<td class="label">Report Title</td>
+<td>GowinSynthesis Report</td>
+</tr>
+<tr>
+<td class="label">Design File</td>
+<td>C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\board\board_id.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\board\rev1\board_rev1_bus.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\board\rev1\board_rev1_tmds.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\board\wt200b\board_wt200b_clock.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\board\wt200b\board_wt200b_config.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\hdmi_audio_cdc.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\cartridge_v9990.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\config.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\msx\bus.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\ram\ram.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\ram\sdram.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\ram\uma.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\sound\i2s_audio_tx.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_bitmap.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_blit.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_blit_addr.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_blit_bitmask.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_blit_fifo.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_clock.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_color_decode.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_palette.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_pattern.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_port.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_priority.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_ram.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_selector.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_shift_buffer.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_sprite.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\tiny9990\t9990_timing.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\video.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\video_dummy.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\peripheral\video\video_upscan.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\opl3_pkg.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\afifo.v<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\calc_envelope_shift.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\calc_phase_inc.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\calc_rhythm_phase.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\channels.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\clk_div.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\control_operators.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\dac_prep.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\edge_detector.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\envelope_generator.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\host_if.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\ksl_add_rom.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\leds.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\mem_multi_bank.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\mem_multi_bank_reset.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\mem_simple_dual_port.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\mem_simple_dual_port_async_read.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\mem_simple_dual_port_bram.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\operator.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\opl3.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\opl3_exp_lut.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\opl3_log_sine_lut.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\phase_generator.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\pipeline_sr.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\reset_sync.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\synchronizer.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\timer.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\timers.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\tremolo.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\trick_sw_detection.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl3\vibrato.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\src\opl4fm.v<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\opl4wave\ymf278b_gowin.v<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\src\opl4_pcm.v<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\src\wave_sdram.v<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\src\yrw801_loader.v<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\src\flash_rw.v<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\src\i2s_feed.v<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\src\moontang_shared_core.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\wave_uma_bridge.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\rtl\src\combined_top.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\hdmi\tmds_channel.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\hdmi\audio_packet_fifo.sv<br>
+C:\Users\ofgod\Documents\Codex\2026-10-13\https-github-com-lfantoniosi-wondertang-https\work\hdmi-nearest-tree\moon\hdmi\packet_stream.sv<br>
+</td>
+</tr>
+<tr>
+<td class="label">GowinSynthesis Constraints File</td>
+<td>---</td>
+</tr>
+<tr>
+<td class="label">Tool Version</td>
+<td>V1.9.12 (64-bit)</td>
+</tr>
+<tr>
+<td class="label">Part Number</td>
+<td>GW2AR-LV18QN88C8/I7</td>
+</tr>
+<tr>
+<td class="label">Device</td>
+<td>GW2AR-18</td>
+</tr>
+<tr>
+<td class="label">Device Version</td>
+<td>C</td>
+</tr>
+<tr>
+<td class="label">Created Time</td>
+<td>Thu Nov 26 18:56:35 2026
+</td>
+</tr>
+<tr>
+<td class="label">Legal Announcement</td>
+<td>Copyright (C)2014-2025 Gowin Semiconductor Corporation. ALL rights reserved.</td>
+</tr>
+</table>
+<h1><a name="summary">Synthesis Details</a></h1>
+<table class="summary_table">
+<tr>
+<td class="label">Top Level Module</td>
+<td>WONDER_OPL4_V9990_TOP</td>
+</tr>
+<tr>
+<td class="label">Synthesis Process</td>
+<td>Running parser:<br/>&nbsp;&nbsp;&nbsp;&nbsp;CPU time = 0h 0m 6s, Elapsed time = 0h 0m 8s, Peak memory usage = 251.512MB<br/>Running netlist conversion:<br/>&nbsp;&nbsp;&nbsp;&nbsp;CPU time = 0h 0m 0s, Elapsed time = 0h 0m 0s, Peak memory usage = 0MB<br/>Running device independent optimization:<br/>&nbsp;&nbsp;&nbsp;&nbsp;Optimizing Phase 0: CPU time = 0h 0m 10s, Elapsed time = 0h 0m 11s, Peak memory usage = 251.512MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Optimizing Phase 1: CPU time = 0h 0m 5s, Elapsed time = 0h 0m 6s, Peak memory usage = 251.512MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Optimizing Phase 2: CPU time = 0h 0m 17s, Elapsed time = 0h 0m 19s, Peak memory usage = 251.512MB<br/>Running inference:<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 0: CPU time = 0h 0m 33s, Elapsed time = 0h 0m 43s, Peak memory usage = 251.512MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 1: CPU time = 0h 0m 0.796s, Elapsed time = 0h 0m 0.835s, Peak memory usage = 251.512MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 2: CPU time = 0h 0m 0.609s, Elapsed time = 0h 0m 0.633s, Peak memory usage = 251.512MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 3: CPU time = 0h 0m 0.5s, Elapsed time = 0h 0m 0.514s, Peak memory usage = 251.512MB<br/>Running technical mapping:<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 0: CPU time = 0h 0m 15s, Elapsed time = 0h 0m 16s, Peak memory usage = 251.512MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 1: CPU time = 0h 0m 7s, Elapsed time = 0h 0m 7s, Peak memory usage = 251.512MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 2: CPU time = 0h 0m 2s, Elapsed time = 0h 0m 2s, Peak memory usage = 251.512MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 3: CPU time = 0h 2m 11s, Elapsed time = 0h 2m 20s, Peak memory usage = 255.828MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 4: CPU time = 0h 0m 5s, Elapsed time = 0h 0m 6s, Peak memory usage = 255.828MB<br/>Generate output files:<br/>&nbsp;&nbsp;&nbsp;&nbsp;CPU time = 0h 0m 5s, Elapsed time = 0h 0m 6s, Peak memory usage = 342.164MB<br/></td>
+</tr>
+<tr>
+<td class="label">Total Time and Memory Usage</td>
+<td>CPU time = 0h 3m 57s, Elapsed time = 0h 4m 25s, Peak memory usage = 342.164MB</td>
+</tr>
+</table>
+<h1><a name="resource">Resource</a></h1>
+<h2><a name="usage">Resource Usage Summary</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label"><b>Resource</b></td>
+<td><b>Usage</b></td>
+</tr>
+<tr>
+<td class="label"><b>I/O Port </b></td>
+<td>54</td>
+</tr>
+<tr>
+<td class="label"><b>Embedded Port </b></td>
+<td>55</td>
+</tr>
+<tr>
+<td class="label"><b>I/O Buf </b></td>
+<td>103</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspIBUF</td>
+<td>14</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspOBUF</td>
+<td>43</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspTBUF</td>
+<td>2</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspIOBUF</td>
+<td>40</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspTLVDS_OBUF</td>
+<td>4</td>
+</tr>
+<tr>
+<td class="label"><b>Register </b></td>
+<td>9816</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFF</td>
+<td>721</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFE</td>
+<td>3035</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFS</td>
+<td>22</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFSE</td>
+<td>22</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFR</td>
+<td>269</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFRE</td>
+<td>532</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFP</td>
+<td>76</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFPE</td>
+<td>111</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFC</td>
+<td>563</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFCE</td>
+<td>4465</td>
+</tr>
+<tr>
+<td class="label"><b>LUT </b></td>
+<td>14880</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspLUT2</td>
+<td>1277</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspLUT3</td>
+<td>5576</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspLUT4</td>
+<td>8027</td>
+</tr>
+<tr>
+<td class="label"><b>ALU </b></td>
+<td>1772</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspALU</td>
+<td>1772</td>
+</tr>
+<tr>
+<td class="label"><b>SSRAM </b></td>
+<td>134</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspRAM16S4</td>
+<td>4</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspRAM16SDP1</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspRAM16SDP2</td>
+<td>3</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspRAM16SDP4</td>
+<td>122</td>
+</tr>
+<tr>
+<td class="label"><b>INV </b></td>
+<td>88</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspINV</td>
+<td>88</td>
+</tr>
+<tr>
+<td class="label"><b>IOLOGIC </b></td>
+<td>3</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspOSER10</td>
+<td>3</td>
+</tr>
+<tr>
+<td class="label"><b>DSP </b></td>
+<td></td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspMULT18X18</td>
+<td>2</td>
+</tr>
+<tr>
+<td class="label"><b>BSRAM </b></td>
+<td>44</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspSPX9</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspSDPB</td>
+<td>17</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspSDPX9B</td>
+<td>4</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDPB</td>
+<td>15</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbsppROM</td>
+<td>6</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbsppROMX9</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label"><b>CLOCK </b></td>
+<td>7</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspCLKDIV</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbsprPLL</td>
+<td>2</td>
+</tr>
+</table>
+<h2><a name="utilization">Resource Utilization Summary</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label"><b>Resource</b></td>
+<td><b>Usage</b></td>
+<td><b>Utilization</b></td>
+</tr>
+<tr>
+<td class="label">Logic</td>
+<td>17544(14968 LUT, 1772 ALU, 134 RAM16) / 20736</td>
+<td>85%</td>
+</tr>
+<tr>
+<td class="label">Register</td>
+<td>9816 / 15915</td>
+<td>62%</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp--Register as Latch</td>
+<td>0 / 15915</td>
+<td>0%</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp--Register as FF</td>
+<td>9816 / 15915</td>
+<td>62%</td>
+</tr>
+<tr>
+<td class="label">BSRAM</td>
+<td>44 / 46</td>
+<td>96%</td>
+</tr>
+</table>
+<h1><a name="timing">Timing</a></h1>
+<h2><a name="clock">Clock Summary:</a></h2>
+<table class="summary_table">
+<tr>
+<th>NO.</th>
+<th>Clock Name</th>
+<th>Type</th>
+<th>Period</th>
+<th>Frequency(MHz)</th>
+<th>Rise</th>
+<th>Fall</th>
+<th>Source</th>
+<th>Master</th>
+<th>Object</th>
+</tr>
+<tr>
+<td>1</td>
+<td>CLK_27M</td>
+<td>Base</td>
+<td>37.037</td>
+<td>27.000</td>
+<td>0.000</td>
+<td>18.519</td>
+<td> </td>
+<td> </td>
+<td>CLK_27M_ibuf/I </td>
+</tr>
+<tr>
+<td>2</td>
+<td>u_v9990/\Video.DCLK </td>
+<td>Base</td>
+<td>10.000</td>
+<td>100.000</td>
+<td>0.000</td>
+<td>5.000</td>
+<td> </td>
+<td> </td>
+<td>u_v9990/Video.DCLK_s/F </td>
+</tr>
+<tr>
+<td>3</td>
+<td>u_clk/u_pll_base/CLKOUT.default_gen_clk</td>
+<td>Generated</td>
+<td>9.259</td>
+<td>108.000</td>
+<td>0.000</td>
+<td>4.630</td>
+<td>CLK_27M_ibuf/I</td>
+<td>CLK_27M</td>
+<td>u_clk/u_pll_base/CLKOUT </td>
+</tr>
+<tr>
+<td>4</td>
+<td>u_clk/u_pll_base/CLKOUTP.default_gen_clk</td>
+<td>Generated</td>
+<td>9.259</td>
+<td>108.000</td>
+<td>4.630</td>
+<td>0.000</td>
+<td>CLK_27M_ibuf/I</td>
+<td>CLK_27M</td>
+<td>u_clk/u_pll_base/CLKOUTP </td>
+</tr>
+<tr>
+<td>5</td>
+<td>u_clk/u_pll_base/CLKOUTD.default_gen_clk</td>
+<td>Generated</td>
+<td>18.519</td>
+<td>54.000</td>
+<td>0.000</td>
+<td>9.259</td>
+<td>CLK_27M_ibuf/I</td>
+<td>CLK_27M</td>
+<td>u_clk/u_pll_base/CLKOUTD </td>
+</tr>
+<tr>
+<td>6</td>
+<td>u_clk/u_pll_base/CLKOUTD3.default_gen_clk</td>
+<td>Generated</td>
+<td>27.778</td>
+<td>36.000</td>
+<td>0.000</td>
+<td>13.889</td>
+<td>CLK_27M_ibuf/I</td>
+<td>CLK_27M</td>
+<td>u_clk/u_pll_base/CLKOUTD3 </td>
+</tr>
+<tr>
+<td>7</td>
+<td>u_clk/u_div_5p4m/CLKOUT.default_gen_clk</td>
+<td>Generated</td>
+<td>185.185</td>
+<td>5.400</td>
+<td>0.000</td>
+<td>92.593</td>
+<td>CLK_27M_ibuf/I</td>
+<td>CLK_27M</td>
+<td>u_clk/u_div_5p4m/CLKOUT </td>
+</tr>
+<tr>
+<td>8</td>
+<td>u_div27/CLKOUT.default_gen_clk</td>
+<td>Generated</td>
+<td>37.037</td>
+<td>27.000</td>
+<td>0.000</td>
+<td>18.519</td>
+<td>u_clk/u_pll_base/CLKOUT</td>
+<td>u_clk/u_pll_base/CLKOUT.default_gen_clk</td>
+<td>u_div27/CLKOUT </td>
+</tr>
+<tr>
+<td>9</td>
+<td>u_div54/CLKOUT.default_gen_clk</td>
+<td>Generated</td>
+<td>18.519</td>
+<td>54.000</td>
+<td>0.000</td>
+<td>9.259</td>
+<td>u_clk/u_pll_base/CLKOUT</td>
+<td>u_clk/u_pll_base/CLKOUT.default_gen_clk</td>
+<td>u_div54/CLKOUT </td>
+</tr>
+<tr>
+<td>10</td>
+<td>u_clk/u_pll_tmds/CLKOUT.default_gen_clk</td>
+<td>Generated</td>
+<td>7.407</td>
+<td>135.000</td>
+<td>0.000</td>
+<td>3.704</td>
+<td>u_clk/u_pll_base/CLKOUT</td>
+<td>u_clk/u_pll_base/CLKOUT.default_gen_clk</td>
+<td>u_clk/u_pll_tmds/CLKOUT </td>
+</tr>
+<tr>
+<td>11</td>
+<td>u_clk/u_pll_tmds/CLKOUTP.default_gen_clk</td>
+<td>Generated</td>
+<td>7.407</td>
+<td>135.000</td>
+<td>0.000</td>
+<td>3.704</td>
+<td>u_clk/u_pll_base/CLKOUT</td>
+<td>u_clk/u_pll_base/CLKOUT.default_gen_clk</td>
+<td>u_clk/u_pll_tmds/CLKOUTP </td>
+</tr>
+<tr>
+<td>12</td>
+<td>u_clk/u_pll_tmds/CLKOUTD.default_gen_clk</td>
+<td>Generated</td>
+<td>14.815</td>
+<td>67.500</td>
+<td>0.000</td>
+<td>7.407</td>
+<td>u_clk/u_pll_base/CLKOUT</td>
+<td>u_clk/u_pll_base/CLKOUT.default_gen_clk</td>
+<td>u_clk/u_pll_tmds/CLKOUTD </td>
+</tr>
+<tr>
+<td>13</td>
+<td>u_clk/u_pll_tmds/CLKOUTD3.default_gen_clk</td>
+<td>Generated</td>
+<td>22.222</td>
+<td>45.000</td>
+<td>0.000</td>
+<td>11.111</td>
+<td>u_clk/u_pll_base/CLKOUT</td>
+<td>u_clk/u_pll_base/CLKOUT.default_gen_clk</td>
+<td>u_clk/u_pll_tmds/CLKOUTD3 </td>
+</tr>
+<tr>
+<td>14</td>
+<td>u_clk/u_div_dac/CLKOUT.default_gen_clk</td>
+<td>Generated</td>
+<td>648.148</td>
+<td>1.543</td>
+<td>0.000</td>
+<td>324.074</td>
+<td>u_clk/u_div_5p4m/CLKOUT</td>
+<td>u_clk/u_div_5p4m/CLKOUT.default_gen_clk</td>
+<td>u_clk/u_div_dac/CLKOUT </td>
+</tr>
+<tr>
+<td>15</td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk</td>
+<td>Generated</td>
+<td>37.037</td>
+<td>27.000</td>
+<td>0.000</td>
+<td>18.519</td>
+<td>u_clk/u_pll_tmds/CLKOUT</td>
+<td>u_clk/u_pll_tmds/CLKOUT.default_gen_clk</td>
+<td>u_clk/u_div_tmds/CLKOUT </td>
+</tr>
+</table>
+<h2><a name="performance">Max Frequency Summary:</a></h2>
+<table class="summary_table">
+<tr>
+<th>NO.</th>
+<th>Clock Name</th>
+<th>Constraint</th>
+<th>Actual Fmax</th>
+<th>Logic Level</th>
+<th>Entity</th>
+</tr>
+<tr>
+<td>1</td>
+<td>u_v9990/\Video.DCLK </td>
+<td>100.000(MHz)</td>
+<td>164.880(MHz)</td>
+<td>7</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>2</td>
+<td>u_clk/u_pll_base/CLKOUT.default_gen_clk</td>
+<td>108.000(MHz)</td>
+<td>93.345(MHz)</td>
+<td>11</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>3</td>
+<td>u_div27/CLKOUT.default_gen_clk</td>
+<td>27.000(MHz)</td>
+<td>73.099(MHz)</td>
+<td>14</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>4</td>
+<td>u_div54/CLKOUT.default_gen_clk</td>
+<td>54.000(MHz)</td>
+<td>45.187(MHz)</td>
+<td>24</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>5</td>
+<td>u_clk/u_div_dac/CLKOUT.default_gen_clk</td>
+<td>1.543(MHz)</td>
+<td>186.220(MHz)</td>
+<td>3</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>6</td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk</td>
+<td>27.000(MHz)</td>
+<td>67.783(MHz)</td>
+<td>15</td>
+<td>TOP</td>
+</tr>
+</table>
+<h2><a name="detail timing">Detail Timing Paths Information</a></h2>
+<h3>Path&nbsp1</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-5.591</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>376.592</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>371.001</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>u_upscan/in_reso_0_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>u_upscan/u_buff_r/R_ADDR_9_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>u_v9990/\Video.DCLK [R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>370.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_v9990/\Video.DCLK </td>
+</tr>
+<tr>
+<td>370.000</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>146</td>
+<td>u_v9990/Video.DCLK_s/F</td>
+</tr>
+<tr>
+<td>370.360</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_upscan/in_reso_0_s0/CLK</td>
+</tr>
+<tr>
+<td>370.592</td>
+<td>0.232</td>
+<td>tC2Q</td>
+<td>RF</td>
+<td>84</td>
+<td>u_upscan/in_reso_0_s0/Q</td>
+</tr>
+<tr>
+<td>371.066</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s11/I2</td>
+</tr>
+<tr>
+<td>371.519</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_upscan/u_buff_r/n1218_s11/F</td>
+</tr>
+<tr>
+<td>371.993</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s13/I2</td>
+</tr>
+<tr>
+<td>372.446</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s13/F</td>
+</tr>
+<tr>
+<td>372.920</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s14/I3</td>
+</tr>
+<tr>
+<td>373.291</td>
+<td>0.371</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s14/F</td>
+</tr>
+<tr>
+<td>373.765</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s8/I3</td>
+</tr>
+<tr>
+<td>374.136</td>
+<td>0.371</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s8/F</td>
+</tr>
+<tr>
+<td>374.610</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s7/I0</td>
+</tr>
+<tr>
+<td>375.127</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s7/F</td>
+</tr>
+<tr>
+<td>375.601</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s6/I0</td>
+</tr>
+<tr>
+<td>376.118</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/n1218_s6/F</td>
+</tr>
+<tr>
+<td>376.592</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/R_ADDR_9_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>370.370</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk</td>
+</tr>
+<tr>
+<td>370.711</td>
+<td>0.341</td>
+<td>tCL</td>
+<td>RR</td>
+<td>608</td>
+<td>u_clk/u_div_tmds/CLKOUT</td>
+</tr>
+<tr>
+<td>371.071</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_upscan/u_buff_r/R_ADDR_9_s1/CLK</td>
+</tr>
+<tr>
+<td>371.036</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>u_upscan/u_buff_r/R_ADDR_9_s1</td>
+</tr>
+<tr>
+<td>371.001</td>
+<td>-0.035</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>u_upscan/u_buff_r/R_ADDR_9_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>0.341</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>0.370</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>7</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.682, 43.036%; route: 3.318, 53.241%; tC2Q: 0.232, 3.723%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp2</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-5.032</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>376.033</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>371.001</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>u_upscan/in_reso_0_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>u_upscan/u_buff_g/R_ADDR_8_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>u_v9990/\Video.DCLK [R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>370.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_v9990/\Video.DCLK </td>
+</tr>
+<tr>
+<td>370.000</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>146</td>
+<td>u_v9990/Video.DCLK_s/F</td>
+</tr>
+<tr>
+<td>370.360</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_upscan/in_reso_0_s0/CLK</td>
+</tr>
+<tr>
+<td>370.592</td>
+<td>0.232</td>
+<td>tC2Q</td>
+<td>RF</td>
+<td>84</td>
+<td>u_upscan/in_reso_0_s0/Q</td>
+</tr>
+<tr>
+<td>371.066</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1217_s7/I2</td>
+</tr>
+<tr>
+<td>371.519</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_upscan/u_buff_g/n1217_s7/F</td>
+</tr>
+<tr>
+<td>371.993</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1217_s8/I1</td>
+</tr>
+<tr>
+<td>372.548</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_upscan/u_buff_g/n1217_s8/F</td>
+</tr>
+<tr>
+<td>373.022</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1219_s6/I0</td>
+</tr>
+<tr>
+<td>373.539</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1219_s6/F</td>
+</tr>
+<tr>
+<td>374.013</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1219_s5/I1</td>
+</tr>
+<tr>
+<td>374.568</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1219_s5/F</td>
+</tr>
+<tr>
+<td>375.042</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1219_s4/I0</td>
+</tr>
+<tr>
+<td>375.559</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1219_s4/F</td>
+</tr>
+<tr>
+<td>376.033</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/R_ADDR_8_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>370.370</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk</td>
+</tr>
+<tr>
+<td>370.711</td>
+<td>0.341</td>
+<td>tCL</td>
+<td>RR</td>
+<td>608</td>
+<td>u_clk/u_div_tmds/CLKOUT</td>
+</tr>
+<tr>
+<td>371.071</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/R_ADDR_8_s1/CLK</td>
+</tr>
+<tr>
+<td>371.036</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>u_upscan/u_buff_g/R_ADDR_8_s1</td>
+</tr>
+<tr>
+<td>371.001</td>
+<td>-0.035</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>u_upscan/u_buff_g/R_ADDR_8_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>0.341</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>0.370</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>6</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.597, 45.778%; route: 2.844, 50.132%; tC2Q: 0.232, 4.090%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp3</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-4.930</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>375.931</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>371.001</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>u_upscan/in_reso_0_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>u_upscan/u_buff_b/R_ADDR_9_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>u_v9990/\Video.DCLK [R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>370.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_v9990/\Video.DCLK </td>
+</tr>
+<tr>
+<td>370.000</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>146</td>
+<td>u_v9990/Video.DCLK_s/F</td>
+</tr>
+<tr>
+<td>370.360</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_upscan/in_reso_0_s0/CLK</td>
+</tr>
+<tr>
+<td>370.592</td>
+<td>0.232</td>
+<td>tC2Q</td>
+<td>RF</td>
+<td>84</td>
+<td>u_upscan/in_reso_0_s0/Q</td>
+</tr>
+<tr>
+<td>371.066</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1218_s9/I2</td>
+</tr>
+<tr>
+<td>371.519</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_upscan/u_buff_b/n1218_s9/F</td>
+</tr>
+<tr>
+<td>371.993</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1218_s10/I1</td>
+</tr>
+<tr>
+<td>372.548</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1218_s10/F</td>
+</tr>
+<tr>
+<td>373.022</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1218_s7/I2</td>
+</tr>
+<tr>
+<td>373.475</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1218_s7/F</td>
+</tr>
+<tr>
+<td>373.949</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1218_s6/I0</td>
+</tr>
+<tr>
+<td>374.466</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1218_s6/F</td>
+</tr>
+<tr>
+<td>374.940</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1218_s5/I0</td>
+</tr>
+<tr>
+<td>375.457</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1218_s5/F</td>
+</tr>
+<tr>
+<td>375.931</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/R_ADDR_9_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>370.370</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk</td>
+</tr>
+<tr>
+<td>370.711</td>
+<td>0.341</td>
+<td>tCL</td>
+<td>RR</td>
+<td>608</td>
+<td>u_clk/u_div_tmds/CLKOUT</td>
+</tr>
+<tr>
+<td>371.071</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/R_ADDR_9_s1/CLK</td>
+</tr>
+<tr>
+<td>371.036</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>u_upscan/u_buff_b/R_ADDR_9_s1</td>
+</tr>
+<tr>
+<td>371.001</td>
+<td>-0.035</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>u_upscan/u_buff_b/R_ADDR_9_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>0.341</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>0.370</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>6</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.495, 44.785%; route: 2.844, 51.051%; tC2Q: 0.232, 4.164%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp4</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-4.784</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>375.785</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>371.001</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>u_upscan/in_reso_0_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>u_upscan/u_buff_g/R_ADDR_9_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>u_v9990/\Video.DCLK [R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>370.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_v9990/\Video.DCLK </td>
+</tr>
+<tr>
+<td>370.000</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>146</td>
+<td>u_v9990/Video.DCLK_s/F</td>
+</tr>
+<tr>
+<td>370.360</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_upscan/in_reso_0_s0/CLK</td>
+</tr>
+<tr>
+<td>370.592</td>
+<td>0.232</td>
+<td>tC2Q</td>
+<td>RF</td>
+<td>84</td>
+<td>u_upscan/in_reso_0_s0/Q</td>
+</tr>
+<tr>
+<td>371.066</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1218_s9/I2</td>
+</tr>
+<tr>
+<td>371.519</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>3</td>
+<td>u_upscan/u_buff_g/n1218_s9/F</td>
+</tr>
+<tr>
+<td>371.993</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1218_s10/I1</td>
+</tr>
+<tr>
+<td>372.548</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1218_s10/F</td>
+</tr>
+<tr>
+<td>373.022</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1218_s7/I2</td>
+</tr>
+<tr>
+<td>373.475</td>
+<td>0.453</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1218_s7/F</td>
+</tr>
+<tr>
+<td>373.949</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1218_s6/I0</td>
+</tr>
+<tr>
+<td>374.466</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1218_s6/F</td>
+</tr>
+<tr>
+<td>374.940</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1218_s5/I3</td>
+</tr>
+<tr>
+<td>375.311</td>
+<td>0.371</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/n1218_s5/F</td>
+</tr>
+<tr>
+<td>375.785</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/R_ADDR_9_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>370.370</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk</td>
+</tr>
+<tr>
+<td>370.711</td>
+<td>0.341</td>
+<td>tCL</td>
+<td>RR</td>
+<td>608</td>
+<td>u_clk/u_div_tmds/CLKOUT</td>
+</tr>
+<tr>
+<td>371.071</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_upscan/u_buff_g/R_ADDR_9_s1/CLK</td>
+</tr>
+<tr>
+<td>371.036</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>u_upscan/u_buff_g/R_ADDR_9_s1</td>
+</tr>
+<tr>
+<td>371.001</td>
+<td>-0.035</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>u_upscan/u_buff_g/R_ADDR_9_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>0.341</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>0.370</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>6</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.349, 43.300%; route: 2.844, 52.424%; tC2Q: 0.232, 4.276%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp5</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-4.143</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>375.144</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>371.001</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>u_upscan/in_reso_2_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>u_upscan/u_buff_b/R_ADDR_3_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>u_v9990/\Video.DCLK [R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>370.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_v9990/\Video.DCLK </td>
+</tr>
+<tr>
+<td>370.000</td>
+<td>0.000</td>
+<td>tCL</td>
+<td>RR</td>
+<td>146</td>
+<td>u_v9990/Video.DCLK_s/F</td>
+</tr>
+<tr>
+<td>370.360</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_upscan/in_reso_2_s0/CLK</td>
+</tr>
+<tr>
+<td>370.592</td>
+<td>0.232</td>
+<td>tC2Q</td>
+<td>RF</td>
+<td>70</td>
+<td>u_upscan/in_reso_2_s0/Q</td>
+</tr>
+<tr>
+<td>371.066</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1226_s11/I1</td>
+</tr>
+<tr>
+<td>371.621</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>7</td>
+<td>u_upscan/u_buff_b/n1226_s11/F</td>
+</tr>
+<tr>
+<td>372.095</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1224_s11/I0</td>
+</tr>
+<tr>
+<td>372.612</td>
+<td>0.517</td>
+<td>tINS</td>
+<td>FF</td>
+<td>2</td>
+<td>u_upscan/u_buff_b/n1224_s11/F</td>
+</tr>
+<tr>
+<td>373.086</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1224_s8/I1</td>
+</tr>
+<tr>
+<td>373.641</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1224_s8/F</td>
+</tr>
+<tr>
+<td>374.115</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1224_s6/I1</td>
+</tr>
+<tr>
+<td>374.670</td>
+<td>0.555</td>
+<td>tINS</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/n1224_s6/F</td>
+</tr>
+<tr>
+<td>375.144</td>
+<td>0.474</td>
+<td>tNET</td>
+<td>FF</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/R_ADDR_3_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>370.370</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>u_clk/u_div_tmds/CLKOUT.default_gen_clk</td>
+</tr>
+<tr>
+<td>370.711</td>
+<td>0.341</td>
+<td>tCL</td>
+<td>RR</td>
+<td>608</td>
+<td>u_clk/u_div_tmds/CLKOUT</td>
+</tr>
+<tr>
+<td>371.071</td>
+<td>0.360</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_upscan/u_buff_b/R_ADDR_3_s1/CLK</td>
+</tr>
+<tr>
+<td>371.036</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>u_upscan/u_buff_b/R_ADDR_3_s1</td>
+</tr>
+<tr>
+<td>371.001</td>
+<td>-0.035</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>u_upscan/u_buff_b/R_ADDR_3_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>0.341</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>0.370</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.182, 45.610%; route: 2.370, 49.541%; tC2Q: 0.232, 4.849%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.360, 100.000%</td></tr>
+</table>
+<br/>
+</div><!-- content -->
+</div><!-- main_wrapper -->
+</body>
+</html>

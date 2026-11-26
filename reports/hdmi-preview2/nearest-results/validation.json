@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "B1_IL0_PAT0",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B1_IL0_PAT1",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B1_IL0_PAT2",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B1_IL1_PAT0",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B1_IL1_PAT1",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B1_IL1_PAT2",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B2_IL0_PAT0",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B2_IL0_PAT1",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B2_IL0_PAT2",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B2_IL1_PAT0",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B2_IL1_PAT1",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B2_IL1_PAT2",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B3_IL0_PAT0",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B3_IL0_PAT1",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B3_IL0_PAT2",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B3_IL1_PAT0",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B3_IL1_PAT1",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B3_IL1_PAT2",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B4_IL0_PAT0",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B4_IL0_PAT1",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B4_IL0_PAT2",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B4_IL1_PAT0",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B4_IL1_PAT1",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "case": "B4_IL1_PAT2",
+      "passed": true,
+      "exit_code": 0
+    }
+  ],
+  "input_hashes": {
+    "rtl/src/peripheral/video/video.sv": "958c4c464c18ca68b9383707731ba5ccd250174cdf8fe9a47d53c5bc72748e1a",
+    "rtl/src/peripheral/video/video_upscan.sv": "2f2d2ed6929db506ab8743b052c7506eb64436d059fbb93fd2c277dac163f652",
+    "tests/nearest/video_upscan_orig.sv": "d4bd71bab1ff38788602f3d78b9d1152f3d73605a424832a74398d4abae7ba39",
+    "tests/nearest/board_tmds_test.sv": "70f3563a5a436ed11f614173434e543b2ef311731ff8d38801c2a91237e1be39",
+    "tests/nearest/board_tmds_orig.sv": "538c5b605aa3a8e181a792caa9f73db06b269282c1720fc6f124b07993c0823a",
+    "tests/nearest/dpb_sim.sv": "74c1ced160cfc86fe2ef717feda97dbc4a941ba757bfdd758dc33ce1bcac98a9",
+    "tests/nearest/dvi_tx_stub.sv": "3096ff3543e3bddad3e6ede1e15f2328318d1b62fd6eac490c5c9ad656cda1db",
+    "tests/nearest/tb_video.sv": "7e3846c7f5aeb446108312eeebdf1ff5afb93bb4a3c273f4676f97dd740f827d"
+  },
+  "scope": "B1-B4, NTSC, progressive/interlaced, ramp/alternating/noise; baseline equivalence BLEND=1 and nearest pixel properties BLEND=0. DPB/DVI models; no physical TV test."
+}

@@ -1,5 +1,12 @@
 # Hardware test record
 
+## HDMI preview2 — hardware testing pending
+
+Image: `wonder_opl4_v9990_hdmi_nearest_preview2.fs`, SHA256 `aab291ac0115f24c906dfe3e6d18663cdb3041f111a5834ac13700d94ee741ca`.
+Nearest-neighbor BLEND=0; stereo 16-bit / 48 kHz HDMI audio unchanged.
+24 scaler cases and the HDMI regression passed. Analyzed timing checks passed;
+no physical test or resolution of the preview1 failure is claimed.
+
 ## HDMI preview1 — instability reported on 2026-11-26
 
 Image: `wonder_opl4_v9990_hdmi_preview.fs`, SHA256

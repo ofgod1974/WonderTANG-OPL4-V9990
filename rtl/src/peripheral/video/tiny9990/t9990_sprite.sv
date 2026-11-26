@@ -628,6 +628,15 @@ module T9990_SPRITE #(
         end
     endgenerate
 
+    // A balanced priority tree preserves lowest-index-first selection.
+    // No register or pixel latency is added; output enable/reset remain below.
+    wire [5:0] selected_spr_pa;
+    wire [1:0] selected_spr_pri;
+    T9990_SPRITE_PRIORITY_TREE #(.COUNT(MAX_SPR_VIEW_COUNT)) u_priority_tree (
+        .VALID(spr_flg), .PA(spr_pa), .PRI(spr_pri),
+        .OUT_PA(selected_spr_pa), .OUT_PRI(selected_spr_pri)
+    );
+
     /***************************************************************
      * カーソル生成
      ***************************************************************/
@@ -709,43 +718,8 @@ module T9990_SPRITE #(
                 end
             end
 `else
-            // PALETTE ADDRESS を出力
-            if(spr_flg[ 0])      PA <= spr_pa[ 0];      //  1番目のスプライトを表示
-            else if(spr_flg[ 1]) PA <= spr_pa[ 1];      //  2番目のスプライトを表示
-            else if(spr_flg[ 2]) PA <= spr_pa[ 2];      //  3番目のスプライトを表示
-            else if(spr_flg[ 3]) PA <= spr_pa[ 3];      //  4番目のスプライトを表示
-            else if(spr_flg[ 4]) PA <= spr_pa[ 4];      //  5番目のスプライトを表示
-            else if(spr_flg[ 5]) PA <= spr_pa[ 5];      //  6番目のスプライトを表示
-            else if(spr_flg[ 6]) PA <= spr_pa[ 6];      //  7番目のスプライトを表示
-            else if(spr_flg[ 7]) PA <= spr_pa[ 7];      //  8番目のスプライトを表示
-            else if(spr_flg[ 8]) PA <= spr_pa[ 8];      //  9番目のスプライトを表示
-            else if(spr_flg[ 9]) PA <= spr_pa[ 9];      // 10番目のスプライトを表示
-            else if(spr_flg[10]) PA <= spr_pa[10];      // 11番目のスプライトを表示
-            else if(spr_flg[11]) PA <= spr_pa[11];      // 12番目のスプライトを表示
-            else if(spr_flg[12]) PA <= spr_pa[12];      // 13番目のスプライトを表示
-            else if(spr_flg[13]) PA <= spr_pa[13];      // 14番目のスプライトを表示
-            else if(spr_flg[14]) PA <= spr_pa[14];      // 15番目のスプライトを表示
-            else if(spr_flg[15]) PA <= spr_pa[15];      // 16番目のスプライトを表示
-            else                 PA <= 0;               // 表示するスプライトが無い
-
-            // PRIORITY を出力
-            if(spr_flg[ 0])      PRI <= spr_pri[ 0];    //  1番目のスプライトを表示
-            else if(spr_flg[ 1]) PRI <= spr_pri[ 1];    //  2番目のスプライトを表示
-            else if(spr_flg[ 2]) PRI <= spr_pri[ 2];    //  3番目のスプライトを表示
-            else if(spr_flg[ 3]) PRI <= spr_pri[ 3];    //  4番目のスプライトを表示
-            else if(spr_flg[ 4]) PRI <= spr_pri[ 4];    //  5番目のスプライトを表示
-            else if(spr_flg[ 5]) PRI <= spr_pri[ 5];    //  6番目のスプライトを表示
-            else if(spr_flg[ 6]) PRI <= spr_pri[ 6];    //  7番目のスプライトを表示
-            else if(spr_flg[ 7]) PRI <= spr_pri[ 7];    //  8番目のスプライトを表示
-            else if(spr_flg[ 8]) PRI <= spr_pri[ 8];    //  9番目のスプライトを表示
-            else if(spr_flg[ 9]) PRI <= spr_pri[ 9];    // 10番目のスプライトを表示
-            else if(spr_flg[10]) PRI <= spr_pri[10];    // 11番目のスプライトを表示
-            else if(spr_flg[11]) PRI <= spr_pri[11];    // 12番目のスプライトを表示
-            else if(spr_flg[12]) PRI <= spr_pri[12];    // 13番目のスプライトを表示
-            else if(spr_flg[13]) PRI <= spr_pri[13];    // 14番目のスプライトを表示
-            else if(spr_flg[14]) PRI <= spr_pri[14];    // 15番目のスプライトを表示
-            else if(spr_flg[15]) PRI <= spr_pri[15];    // 16番目のスプライトを表示
-            else                 PRI <= 2'b01;          // 表示するスプライトが無い
+            PA <= selected_spr_pa;
+            PRI <= selected_spr_pri;
 `endif
 
             EOR <= 0;
@@ -1005,3 +979,26 @@ module T9990_SPRITE_PATTERN (
 endmodule
 
 `default_nettype wire
+
+
+// Integration optimization, 2026: balanced lowest-index priority selection.
+// COUNT must be a power of two; the V9990 sprite engine instantiates COUNT=16.
+module T9990_SPRITE_PRIORITY_TREE #(parameter COUNT=16) (
+    input wire VALID[0:COUNT-1],
+    input wire [5:0] PA[0:COUNT-1],
+    input wire [1:0] PRI[0:COUNT-1],
+    output wire [5:0] OUT_PA,
+    output wire [1:0] OUT_PRI
+);
+    wire [8:0] tree[1:2*COUNT-1];
+    generate
+        for(genvar i=0;i<COUNT;i=i+1) begin: leaf
+            assign tree[COUNT+i]={VALID[i],PRI[i],PA[i]};
+        end
+        for(genvar i=1;i<COUNT;i=i+1) begin: branch
+            assign tree[i]=tree[2*i][8] ? tree[2*i] : tree[2*i+1];
+        end
+    endgenerate
+    assign OUT_PA=tree[1][8] ? tree[1][5:0] : 6'd0;
+    assign OUT_PRI=tree[1][8] ? tree[1][7:6] : 2'b01;
+endmodule

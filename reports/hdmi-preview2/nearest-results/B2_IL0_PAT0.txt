@@ -1,0 +1,18 @@
+CONFIG MODE=B2 PAL=0 IL=0 PAT=0 PHASE=37 FRAMES=2 SEQ=0 PALLAG=0
+SUMMARY cuadros_entrada=4 cuadros_comprobados b1=2 b0=2
+SUMMARY orig==b1 (vs,hs,rgb): 1792088 ciclos, 0 diferencias; DE en cuadros NTSC: 1792088 ciclos, 0 diferencias; DE distinto en cuadros PAL (esperado): 0 ciclos
+SUMMARY b1==b0 (vs,hs,de): 0 diferencias; estado interno distinto: 0
+SUMMARY caja blanca: 1792087 ciclos, 704256 en estados de mezcla, 301824 con P; errores BLEND=1 0, BLEND=0 0, R_ADDR de BLEND=0 en B4 0
+SUMMARY b1: 2 cuadros (2 NTSC 855x524 / 0 PAL 855x626); errores: linea 0, cuadro 0, DE 0, identidad 0, propiedad 0; DE desde el ciclo 68 de la linea
+SUMMARY b1: primer punto de DE distinto de 0 en 960 de 960 lineas; lineas realineadas tras un cambio de modo: 0
+SUMMARY b1: lineas de entrada en DE (FIELD = 0): NTSC 15-255, PAL 1073741824--1
+SUMMARY b0: 2 cuadros (2 NTSC 855x524 / 0 PAL 855x626); errores: linea 0, cuadro 0, DE 0, identidad 0, propiedad 0; DE desde el ciclo 68 de la linea
+SUMMARY b0: primer punto de DE distinto de 0 en 960 de 960 lineas; lineas realineadas tras un cambio de modo: 0
+SUMMARY b0: lineas de entrada en DE (FIELD = 0): NTSC 15-255, PAL 1073741824--1
+SUMMARY b0: rampa: salto maximo 1; tramos de 1/2/3/4+ puntos: 46080/320640/0/0
+SUMMARY margen lectura->reescritura del buffer (ciclos de 27 MHz): FIELD=0 1027, FIELD=1 -1 (200832 muestras)
+RESULT PASS
+- tests/nearest\tb_video.sv:543: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 717ms; walltime 24.792 s; speed 0.000 s/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 4 MB

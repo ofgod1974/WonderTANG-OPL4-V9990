@@ -1,0 +1,13 @@
+{
+  "version": "0.3.0-hdmi-preview2",
+  "base_commit": "389e04f",
+  "upstream": "https://github.com/Papipapito/V9990TANG",
+  "upstream_commit": "312e2691fe61a64373bebfea5a13d84f5693a021",
+  "upstream_blob": "bf75d4f08e60c6c835ac4ae4bf51f27cabdeeb60",
+  "upstream_file_sha256": "2529ebed51101a2d06ccc6e80dfd65cdfea45f16ba256caa29530ed21b5e8cbf",
+  "scope": "BLEND parameter and nearest-neighbor horizontal scaler, including B4 read stepping. Upstream port excludes PAL/core/bus/memory-arbitration changes; separate local sprite selector optimization is recorded here.",
+  "audio": "Unchanged stereo 16-bit 48 kHz HDMI and mono SOUNDIN",
+  "validation": "RTL scaler 24/24 and HDMI regression passed; analyzed timing passed; hardware pending",
+  "validation_report": "../reports/hdmi-preview2/validation.json",
+  "local_optimization": "Balanced 16-sprite priority tree; no added latency; 8454144 equivalence cases passed"
+}

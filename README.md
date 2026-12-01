@@ -1,5 +1,5 @@
-> **Variante locale 0.3.0-hdmi-preview2 — OPL4 stereo su HDMI.**
-> Base v0.2.0 / Versione 1. Non ancora validata sulla cartuccia.
+> **0.3.0-hdmi-preview2 — OPL4 stereo su HDMI, con test hardware positivi.**
+> Base v0.2.0 / Versione 1. Provata dal proprietario con cinque giochi; test ancora in corso.
 > Vedere [progetto HDMI e verifiche](docs/hdmi-preview2.md).
 > La documentazione v0.2.0 sotto descrive la base; gli esiti hardware della
 > Versione 1 non costituiscono una prova del nuovo trasmettitore HDMI.
@@ -77,15 +77,18 @@ alternate-board components are outside this build.
 
 ## Current HDMI validation
 
-Local candidate: [`wonder_opl4_v9990_hdmi_nearest_preview2.fs`](firmware/wonder_opl4_v9990_hdmi_nearest_preview2.fs).
+HDMI firmware: [`wonder_opl4_v9990_hdmi_nearest_preview2.fs`](firmware/wonder_opl4_v9990_hdmi_nearest_preview2.fs).
 The scaler uses nearest-neighbor `BLEND=0` from Papipapito/V9990TANG;
 audio remains stereo 16-bit / 48 kHz. Analyzed setup/hold violations: zero;
 minimum setup 0.143 ns, hold 0.060 ns. Scaler regression: 24/24 cases;
 HDMI regression passed. [Validation and programming](docs/hdmi-preview2.md).
 
-Preview2 has not been tested on the cartridge. Preview1 showed Monkey Island
-instability; see [hardware records](docs/hardware-tests.md). Stable v0.2.0 remains
-the rollback. This local candidate is not a published GitHub release.
+On 2026-12-01 the owner reports HDMI preview2 working with Monkey Island 1 and 2,
+Go Figure, Life on Earth, and Myths and Dragons, and explicitly validates the
+same games for v0.2.0 (analog audio). Further testing is in progress; exact builds,
+duration and full playthroughs are unspecified. See [hardware records](docs/hardware-tests.md).
+Preview1's failure is retained in the history. v0.2.0 remains the rollback.
+[Download the HDMI release](https://github.com/ofgod1974/WonderTANG-OPL4-V9990/releases/tag/v0.3.0-hdmi-preview2).
 Only the FPGA `.fs` changes; YRW801 remains at `0x200000`.
 The local sprite priority selector is balanced without adding registers or latency; 8,454,144 equivalence cases passed.
 
@@ -103,7 +106,8 @@ Hardware reports from the project owner, Philips NMS8245, Pico+ and WonderTANG:
 | Monkey Island 1, V9990/OPL4 conversion | Tester reports good V9990 graphics and OPL4 audio together. Previous firmware showed incorrect colors and graphics glitches with the same game. |
 | Monkey Island 2, V9990/OPL4 conversion | Tester reports good V9990 graphics and OPL4 audio together. Exact conversion versions and test duration were not supplied. |
 | BASIC FM / PCM / wave ROM / RAM tests | No completed results recorded. |
-| Other V9990 programs and game completion | Not established by these two reports. |
+| Go Figure; Life on Earth; Myths and Dragons | Owner validates these games for v0.2.0 on 2026-12-01; further tests in progress. |
+| Complete playthroughs and all V9990 modes | Not established by the reported tests. |
 
 These are user-reported observations, not independent or exhaustive validation.
 The new-arbitration experiment remains separate and has no recorded MSX test.

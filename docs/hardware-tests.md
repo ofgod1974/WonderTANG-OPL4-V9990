@@ -1,11 +1,29 @@
 # Hardware test record
 
-## HDMI preview2 — hardware testing pending
+## HDMI preview2 — positive owner tests reported on 2026-12-01
 
-Image: `wonder_opl4_v9990_hdmi_nearest_preview2.fs`, SHA256 `aab291ac0115f24c906dfe3e6d18663cdb3041f111a5834ac13700d94ee741ca`.
-Nearest-neighbor BLEND=0; stereo 16-bit / 48 kHz HDMI audio unchanged.
-24 scaler cases and the HDMI regression passed. Analyzed timing checks passed;
-no physical test or resolution of the preview1 failure is claimed.
+Image: `wonder_opl4_v9990_hdmi_nearest_preview2.fs`, SHA256
+`aab291ac0115f24c906dfe3e6d18663cdb3041f111a5834ac13700d94ee741ca`.
+Reporter: ofgod1974. Established setup: Philips NMS8245, Pico+ boot/storage,
+WonderTANG 2.02b / Tang Nano 20K in slot 2. No setup change was reported.
+The owner confirms this HDMI version works and explicitly validates the same
+game list for the previous v0.2.0 version. The latter has analog audio only.
+
+| Software | HDMI preview2 | v0.2.0 previous version |
+|---|---|---|
+| Monkey Island 1 | Reported working, HDMI video/audio | Reported working; analog audio |
+| Monkey Island 2 | Reported working, HDMI video/audio | Reported working; analog audio |
+| Go Figure | Reported working, HDMI video/audio | Reported working; analog audio |
+| Life on Earth | Reported working, HDMI video/audio | Reported working; analog audio |
+| Myths and Dragons | Reported working, HDMI video/audio | Reported working; analog audio |
+
+The HDMI routing is reported working with these games. Exact software builds,
+test duration, complete playthroughs and a separate stereo channel-isolation
+test were not supplied. Further testing remains in progress. This is a positive
+owner report, not independent or exhaustive validation of MSX compatibility.
+The old preview1 failure below is retained; these results do not retroactively
+validate that unstable HDMI image or establish its failure's root cause.
+Build-time RTL and timing reports remain unchanged as historical evidence.
 
 ## HDMI preview1 — instability reported on 2026-11-26
 
@@ -41,6 +59,9 @@ this incident. The older positive reports below are historical observations.
 
 
 ## Version 0.2.0 (local alias: Versione 1)
+
+Update 2026-12-01: the owner explicitly validates all five games in the table
+above for this previous version as well. Audio on v0.2.0 remains analog.
 
 Report received in the project conversation on 2026-11-07. Reporter: project
 owner ofgod1974. Setup in the established test context: Philips NMS8245,

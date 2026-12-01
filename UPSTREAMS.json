@@ -14,7 +14,7 @@
   "gowin_version": "1.9.12",
   "place_option": 2,
   "route_option": 2,
-  "validation": "24 scaler cases and HDMI regression passed; analyzed setup/hold minimum 0.143/0.060 ns. No hardware test of preview2.",
+  "validation": "24 scaler cases, 8454144 sprite priority equivalence cases and HDMI regression passed; analyzed setup/hold minimum 0.143/0.060 ns. Positive owner game tests recorded in docs/hardware-tests.md.",
   "version": "0.3.0-hdmi-preview2",
   "local_alias": "HDMI preview2; nearest-neighbor BLEND=0; original UMA and P6 fix",
   "firmware_file": "firmware/wonder_opl4_v9990_hdmi_nearest_preview2.fs",
@@ -22,7 +22,20 @@
     "version": "0.2.0",
     "firmware_file": "firmware/wonder_opl4_v9990_v0.2.0.fs",
     "firmware_sha256": "256c658fbe7e0be09aeeb57c3cd7ef7174c82f88c55fc688895a505c40b55734",
-    "validation": "Zero analyzed setup/hold violations, minimum setup slack 0.009 ns. Tester reports good V9990 graphics and OPL4 audio in Monkey Island 1 and 2 conversions; no full RTL simulation or exhaustive hardware validation."
+    "validation": "Zero analyzed setup/hold violations, minimum setup slack 0.009 ns. Tester reports good V9990 graphics and OPL4 audio in Monkey Island 1 and 2 conversions; no full RTL simulation or exhaustive hardware validation.",
+    "hardware_validation": {
+      "status": "positive_owner_report",
+      "date": "2026-12-01",
+      "games": [
+        "Monkey Island 1",
+        "Monkey Island 2",
+        "Go Figure",
+        "Life on Earth",
+        "Myths and Dragons"
+      ],
+      "audio": "Analog only; no HDMI audio in v0.2.0",
+      "scope": "Owner reports these games working; exact software builds, duration and full playthroughs unspecified. Further testing in progress."
+    }
   },
   "HDMI": {
     "origin": "https://github.com/hdl-util/hdmi",
@@ -33,7 +46,7 @@
     "details": "docs/hdmi-preview.md",
     "packetization": "Fixed 27 MHz / stereo 48 kHz stream: static packet ROM and dynamic PCM/BCH; formats and TMDS coding derived from MoonTANG/hdl-util."
   },
-  "firmware_status": "Local experimental preview2; RTL/timing passed; hardware test pending.",
+  "firmware_status": "Experimental HDMI preview2; positive owner hardware tests reported 2026-12-01; further testing in progress.",
   "V9990TANG": {
     "upstream": "https://github.com/Papipapito/V9990TANG",
     "upstream_commit": "312e2691fe61a64373bebfea5a13d84f5693a021",
@@ -57,8 +70,18 @@
     "same_setup_v020_comparison": "Pending for this incident"
   },
   "hardware_validation": {
-    "status": "pending",
+    "status": "positive_owner_report",
+    "date": "2026-12-01",
     "version": "0.3.0-hdmi-preview2",
+    "games": [
+      "Monkey Island 1",
+      "Monkey Island 2",
+      "Go Figure",
+      "Life on Earth",
+      "Myths and Dragons"
+    ],
+    "audio": "HDMI OPL4 stereo routing reported working",
+    "scope": "Owner reports these games working; exact software builds, duration and full playthroughs unspecified. Further testing in progress.",
     "root_cause_of_preview1_confirmed": false
   },
   "replicate_resources": false,

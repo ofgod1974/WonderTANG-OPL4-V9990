@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-01 — HDMI preview2 hardware report and publication
+
+- Publish the unchanged HDMI preview2 firmware with positive owner reports for Monkey Island 1/2, Go Figure, Life on Earth and Myths and Dragons.
+- Record the owner's explicit validation of the same games on previous v0.2.0 (analog audio).
+- Keep preview1 failure history and build-time reports; broader testing remains in progress.
+
 ## 0.3.0-hdmi-preview2 - 2026-11-26 (local experimental candidate)
 
 - Port only the V9990TANG BLEND=0 nearest-neighbor scaler, including B4 read stepping.

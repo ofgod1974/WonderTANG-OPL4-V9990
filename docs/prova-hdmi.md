@@ -1,6 +1,6 @@
 # HDMI preview2 — scaler più leggero, audio stereo invariato
 
-Versione `0.3.0-hdmi-preview2`, compilata il 26 novembre 2026. Da provare sulla cartuccia.
+Versione `0.3.0-hdmi-preview2`, compilata il 26 novembre 2026. Test hardware positivi riferiti il 1 dicembre 2026.
 
 ## Cosa cambia rispetto alla preview1
 
@@ -44,8 +44,12 @@ Report in `reports/hdmi-preview2/`. I modelli di RAM e serializzatore usati
 nei test non sostituiscono la prova fisica. PAL e sistema MSX completo non simulati.
 
 La preview1 ha mostrato glitch e schermo nero con Monkey Island.
-Questa preview2 **non è ancora provata sull'hardware**: non dichiariamo risolto
-il blocco finché non supera la stessa sequenza del gioco.
+Il proprietario riferisce la preview2 funzionante con Monkey Island 1 e 2,
+Go Figure, Life on Earth e Myths and Dragons. Conferma gli stessi test anche
+per la v0.2.0 precedente (audio analogico). Sono test positivi iniziali:
+durata, build dei giochi e partite complete non sono specificate; altre prove
+sono in corso. Il guasto della preview1 resta documentato senza attribuirgli
+una causa certa. Vedere [registro dei test](hardware-tests.md).
 
 ## Come flashare
 
